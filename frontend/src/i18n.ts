@@ -53,7 +53,12 @@ const en = {
   noForecastShort: 'No forecast',
   listen: 'Listen',
   stopAudio: 'Stop',
-  noTeVoice: 'This phone has no Telugu voice installed, so it is reading in English.',
+  noTeVoice: 'Telugu audio could not load (check the internet), so it is reading in English.',
+  teAudioLoading: 'Getting Telugu audio…',
+  teAudioFailed: 'Telugu audio could not load. Please check the internet and try again.',
+  micCheck: 'Check the words in the box (you can correct them), then press Send.',
+  micNoSpeech: 'I did not hear anything. Tap the mic and speak.',
+  micDenied: 'Microphone permission is off. Allow it in the browser settings.',
   addFav: 'Add to favourites',
   removeFav: 'Remove favourite',
   backAll: 'All prices',
@@ -320,7 +325,7 @@ const en = {
   login: 'Log in',
   demoAccounts: 'Demo accounts: officer / officer@123 · admin / admin@123 · fpo / fpo@123',
   loggedInAs: 'Logged in as',
-  footer: 'Prices: AGMARKNET (Ministry of Agriculture & Farmers Welfare) via data.gov.in, GODL-India licence. Weather: Open-Meteo. Advice only — the farmer decides.',
+  footer: 'Prices: AGMARKNET (Ministry of Agriculture & Farmers Welfare) via data.gov.in, GODL-India licence. Weather: Open-Meteo. Telugu voice: Piper (AI4Bharat IndicVoices-R, CC-BY-4.0). Advice only — the farmer decides.',
 }
 
 export type DictKey = keyof typeof en
@@ -377,7 +382,12 @@ const te: Record<DictKey, string> = {
   noForecastShort: 'అంచనా లేదు',
   listen: 'వినండి',
   stopAudio: 'ఆపండి',
-  noTeVoice: 'ఈ ఫోన్‌లో తెలుగు వాయిస్ లేదు, అందుకే ఇంగ్లీష్‌లో వినిపిస్తోంది.',
+  noTeVoice: 'తెలుగు ఆడియో రాలేదు (ఇంటర్నెట్ చూడండి), అందుకే ఇంగ్లీష్‌లో వినిపిస్తోంది.',
+  teAudioLoading: 'తెలుగు ఆడియో వస్తోంది…',
+  teAudioFailed: 'తెలుగు ఆడియో రాలేదు. ఇంటర్నెట్ చూసి మళ్లీ ప్రయత్నించండి.',
+  micCheck: 'బాక్స్‌లోని మాటలు సరిచూసుకోండి (మార్చవచ్చు), తర్వాత పంపు బటన్ నొక్కండి.',
+  micNoSpeech: 'ఏమీ వినిపించలేదు. మైక్ నొక్కి మాట్లాడండి.',
+  micDenied: 'మైక్రోఫోన్ అనుమతి లేదు. బ్రౌజర్ సెట్టింగ్స్‌లో అనుమతించండి.',
   addFav: 'ఇష్టమైనవాటిలో చేర్చండి',
   removeFav: 'ఇష్టమైనది తీసివేయండి',
   backAll: 'అన్ని ధరలు',
@@ -644,7 +654,7 @@ const te: Record<DictKey, string> = {
   login: 'లాగిన్',
   demoAccounts: 'డెమో ఖాతాలు: officer / officer@123 · admin / admin@123 · fpo / fpo@123',
   loggedInAs: 'లాగిన్ అయినవారు',
-  footer: 'ధరలు: అగ్‌మార్క్‌నెట్ (వ్యవసాయ, రైతు సంక్షేమ మంత్రిత్వ శాఖ), data.gov.in ద్వారా, GODL-India లైసెన్స్. వాతావరణం: Open-Meteo. ఇది సూచన మాత్రమే — నిర్ణయం రైతుదే.',
+  footer: 'ధరలు: అగ్‌మార్క్‌నెట్ (వ్యవసాయ, రైతు సంక్షేమ మంత్రిత్వ శాఖ), data.gov.in ద్వారా, GODL-India లైసెన్స్. వాతావరణం: Open-Meteo. తెలుగు వాయిస్: Piper (AI4Bharat IndicVoices-R, CC-BY-4.0). ఇది సూచన మాత్రమే — నిర్ణయం రైతుదే.',
 }
 
 export const dict: Record<Lang, Record<DictKey, string>> = { en, te }

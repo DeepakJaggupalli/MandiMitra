@@ -12,6 +12,7 @@ from datetime import date
 from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
+from fastapi.responses import Response
 from pydantic import BaseModel, Field
 
 from backend.app import settings
@@ -21,6 +22,7 @@ from backend.app.auth import authenticate, current_user, make_token, require
 from backend.app.db import get_db, now
 from backend.app.netprice import compare_markets
 from backend.app.store import get_store
+from backend.app import tts
 
 app = FastAPI(title="MandiMitra API", version="1.0.0", docs_url="/api/docs", openapi_url="/api/openapi.json", redoc_url=None)
 app.add_middleware(GZipMiddleware, minimum_size=1000)
@@ -51,6 +53,22 @@ def _crop_market(crop: str, market: str | None = None):
 def health():
     s = get_store()
     return {"status": "ok", "data_as_of": s.meta["data_as_of"], "db": get_db().kind, "llm": settings.LLM_ENABLED}
+
+
+@app.get("/api/tts")
+def speak_telugu(text: str = Query(..., max_length=3000)):
+    """Telugu audio for devices without a Telugu voice. Same text -> same audio, so the CDN caches it."""
+    cleaned = tts.clean_text(text)
+    if not tts.is_telugu(cleaned):
+        raise HTTPException(400, f"Telugu text only, up to {tts.MAX_CHARS} characters")
+    try:
+        audio, media = tts.synthesize(cleaned)
+    except tts.TTSUnavailable:
+        raise HTTPException(503, "Telugu voice is not available right now")
+    return Response(audio, media_type=media, headers={
+        "Cache-Control": "public, max-age=604800, s-maxage=31536000, immutable",
+        "X-Voice-Credit": tts.CREDIT,
+    })
 
 
 @app.get("/api/meta")

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { speak, stopSpeaking, warmVoices } from '../speech'
 import { api, type AskContext, type AskResponse, type Lang } from '../api'
 import { loadJSON, saveJSON, useApp } from '../state'
 import { FmtDate } from '../components/common'
@@ -49,24 +50,6 @@ const DEFAULTS: Record<Lang, string[]> = {
   ],
 }
 
-function speak(text: string, lang: Lang, onEnd: () => void) {
-  if (!('speechSynthesis' in window)) return false
-  const synth = window.speechSynthesis
-  synth.cancel()
-  const u = new SpeechSynthesisUtterance(text)
-  const want = lang === 'te' ? 'te' : 'en'
-  const voices = synth.getVoices()
-  const v =
-    voices.find((x) => x.lang.toLowerCase().startsWith(want) && x.lang.toLowerCase().includes('in')) ??
-    voices.find((x) => x.lang.toLowerCase().startsWith(want))
-  if (v) u.voice = v
-  u.lang = lang === 'te' ? 'te-IN' : 'en-IN'
-  u.rate = 0.95
-  u.onend = onEnd
-  u.onerror = onEnd
-  synth.speak(u)
-  return true
-}
 
 export function AskPage() {
   const { t, lang } = useApp()
@@ -88,11 +71,10 @@ export function AskPage() {
   }, [msgs])
 
   useEffect(() => {
-    // warm up voices list (Chrome loads it async)
-    if ('speechSynthesis' in window) window.speechSynthesis.getVoices()
+    warmVoices()
     return () => {
       recRef.current?.abort()
-      if ('speechSynthesis' in window) window.speechSynthesis.cancel()
+      stopSpeaking()
     }
   }, [])
 
@@ -105,6 +87,7 @@ export function AskPage() {
     const uid = `u${Date.now()}`
     setMsgs((m) => [...m, { id: uid, role: 'user', text: question }])
     setInput('')
+    setMicMsg(null)
     setBusy(true)
     try {
       const saved = loadJSON<{ lat?: number; lon?: number; quantity_qtl?: number } | null>('mm_origin', null)
@@ -135,25 +118,44 @@ export function AskPage() {
     const rec = new SR()
     rec.lang = lang === 'te' ? 'te-IN' : 'en-IN'
     rec.interimResults = true
-    rec.continuous = false
+    // keep listening through short pauses; Android's recogniser repeats words in continuous mode
+    rec.continuous = !/Android/i.test(navigator.userAgent)
     rec.maxAlternatives = 1
     let finalText = ''
+    let heard = ''
+    let timer: number | undefined
+    const stopAfter = (ms: number) => {
+      window.clearTimeout(timer)
+      timer = window.setTimeout(() => rec.stop(), ms)
+    }
+    stopAfter(8000) // nothing said at all
+    const cap = window.setTimeout(() => rec.stop(), 45000)
     rec.onresult = (e) => {
+      let fin = ''
       let interim = ''
-      for (let i = e.resultIndex; i < e.results.length; i++) {
+      for (let i = 0; i < e.results.length; i++) {
         const r = e.results[i]
-        if (r.isFinal) finalText += r[0].transcript
+        if (r.isFinal) fin += r[0].transcript + ' '
         else interim += r[0].transcript
       }
-      setInput((finalText + interim).trim())
+      finalText = fin.replace(/\s+/g, ' ').trim()
+      heard = (fin + interim).replace(/\s+/g, ' ').trim()
+      setInput(heard)
+      stopAfter(3500) // stop after 3.5 seconds of quiet
     }
     rec.onerror = (e) => {
-      setMicMsg(e.error === 'not-allowed' ? 'Microphone permission denied.' : `Mic: ${e.error}`)
+      setMicMsg(e.error === 'not-allowed' ? t('micDenied') : e.error === 'no-speech' ? t('micNoSpeech') : `Mic: ${e.error}`)
     }
     rec.onend = () => {
+      window.clearTimeout(timer)
+      window.clearTimeout(cap)
       setListening(false)
       recRef.current = null
-      if (finalText.trim()) void send(finalText)
+      const text = finalText || heard
+      if (text) {
+        setInput(text)
+        setMicMsg(t('micCheck'))
+      }
     }
     recRef.current = rec
     setMicMsg(null)
@@ -167,12 +169,15 @@ export function AskPage() {
 
   const play = (m: Msg) => {
     if (speakingId === m.id) {
-      window.speechSynthesis?.cancel()
+      stopSpeaking()
       setSpeakingId(null)
       return
     }
     const l: Lang = m.res?.lang === 'en' ? 'en' : m.res?.lang === 'te' ? 'te' : lang
-    if (speak(m.text, l, () => setSpeakingId(null))) setSpeakingId(m.id)
+    setSpeakingId(m.id)
+    void speak({ te: l === 'te' ? m.text : '', en: l === 'en' ? m.text : '', lang: l, onEnd: () => setSpeakingId(null) }).then((how) => {
+      if (how === 'none' && l === 'te') setMicMsg(t('teAudioFailed'))
+    })
   }
 
   const sendFeedback = (m: Msg, helpful: boolean, corr: string | null) => {

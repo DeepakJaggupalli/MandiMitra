@@ -33,6 +33,16 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,ico,webmanifest}'],
         runtimeCaching: [
           {
+            // Telugu audio never changes for the same text, so keep it for offline replays
+            urlPattern: ({ url }) => url.pathname === '/api/tts',
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'mandimitra-tts',
+              expiration: { maxEntries: 80, maxAgeSeconds: 60 * 60 * 24 * 7 },
+              cacheableResponse: { statuses: [200] },
+            },
+          },
+          {
             urlPattern: ({ url, request }) => url.pathname.startsWith('/api/') && request.method === 'GET',
             handler: 'NetworkFirst',
             options: {

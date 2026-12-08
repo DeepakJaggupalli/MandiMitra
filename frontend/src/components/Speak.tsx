@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useApp } from '../state'
+import { speak, stopSpeaking, warmVoices } from '../speech'
 
 /** Only one thing speaks at a time; every button listens to this. */
 let activeId: string | null = null
@@ -9,75 +10,55 @@ const setActive = (id: string | null) => {
   listeners.forEach((l) => l(id))
 }
 
-function pickVoice(want: 'te' | 'en'): SpeechSynthesisVoice | undefined {
-  const voices = window.speechSynthesis.getVoices()
-  return (
-    voices.find((v) => v.lang.toLowerCase().startsWith(want) && v.lang.toLowerCase().includes('in')) ??
-    voices.find((v) => v.lang.toLowerCase().startsWith(want))
-  )
-}
-
 /**
- * Speaker button. Reads the Telugu text with a Telugu voice; if the phone has no Telugu
- * voice it reads the English text instead and says so.
+ * Speaker button. Reads the Telugu text in Telugu (the device's voice, or our server's Telugu voice
+ * when the device has none) and the English text in English.
  */
 export function SpeakButton({ id, te, en, big = false }: { id: string; te: string; en: string; big?: boolean }) {
   const { t, lang } = useApp()
   const [speaking, setSpeaking] = useState(activeId === id)
+  const [loading, setLoading] = useState(false)
   const [note, setNote] = useState<string | null>(null)
-  const supported = typeof window !== 'undefined' && 'speechSynthesis' in window
 
   useEffect(() => {
     const l = (a: string | null) => setSpeaking(a === id)
     listeners.add(l)
-    if (supported) window.speechSynthesis.getVoices() // warm up the voice list
+    warmVoices()
     return () => {
       listeners.delete(l)
     }
-  }, [id, supported])
-
-  if (!supported) return null
+  }, [id])
 
   const onClick = (e: React.MouseEvent) => {
     e.preventDefault()
     e.stopPropagation()
-    const synth = window.speechSynthesis
-    synth.cancel()
     if (speaking) {
+      stopSpeaking()
+      setLoading(false)
       setActive(null)
       return
     }
-    let useLang: 'te' | 'en' = lang
-    let voice = pickVoice(useLang)
-    if (useLang === 'te' && !voice && synth.getVoices().length > 0) {
-      useLang = 'en'
-      voice = pickVoice('en')
-      setNote(t('noTeVoice'))
-    } else {
-      setNote(null)
-    }
-    const u = new SpeechSynthesisUtterance(useLang === 'te' ? te : en)
-    if (voice) u.voice = voice
-    u.lang = useLang === 'te' ? 'te-IN' : 'en-IN'
-    u.rate = 0.9
-    u.onend = u.onerror = () => {
-      if (activeId === id) setActive(null)
-    }
+    setNote(null)
     setActive(id)
-    synth.speak(u)
+    void speak({
+      te,
+      en,
+      lang,
+      onLoading: setLoading,
+      onEnglish: () => setNote(t('noTeVoice')),
+      onEnd: () => {
+        if (activeId === id) setActive(null)
+      },
+    })
   }
 
+  const icon = loading ? '⏳' : speaking ? '⏹' : '🔊'
+  const label = loading ? t('teAudioLoading') : speaking ? t('stopAudio') : t('listen')
   return (
     <>
-      <button
-        type="button"
-        className={big ? 'btn btn-primary btn-listen' : 'icon-btn'}
-        onClick={onClick}
-        aria-label={speaking ? t('stopAudio') : t('listen')}
-        title={speaking ? t('stopAudio') : t('listen')}
-      >
-        <span aria-hidden="true">{speaking ? '⏹' : '🔊'}</span>
-        {big && <span>{speaking ? t('stopAudio') : t('listen')}</span>}
+      <button type="button" className={big ? 'btn btn-primary btn-listen' : 'icon-btn'} onClick={onClick} aria-label={label} title={label}>
+        <span aria-hidden="true">{icon}</span>
+        {big && <span>{label}</span>}
       </button>
       {big && note && <p className="muted small">{note}</p>}
     </>

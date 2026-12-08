@@ -4,3 +4,7 @@ fastapi==0.162.0
 pydantic==2.14.2
 PyJWT==2.15.1
 psycopg[binary]==3.3.8
+# Telugu speech for devices without a Telugu voice (backend/app/tts.py)
+piper-tts==1.9.0
+onnxruntime==1.32.0
+lameenc==1.9.0

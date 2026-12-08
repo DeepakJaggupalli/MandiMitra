@@ -189,3 +189,14 @@ def test_extra_crops_prices_only():
             assert m["min"] <= m["modal"] <= m["max"] and m["date"] <= d["as_of"]
             assert all(len(h) == 4 for h in m["history"])
     assert client.get("/api/extra/unicorn").status_code == 404
+
+
+def test_tts_only_speaks_telugu_and_tidies_text():
+    from backend.app import tts
+
+    assert tts.clean_text("ధర ₹3,400 ▲") == "ధర 3400 రూపాయలు"
+    assert tts.is_telugu("మదనపల్లెలో టమాటా ధర 2700 రూపాయలు.")
+    assert not tts.is_telugu("Tomato price today")
+    assert not tts.is_telugu("ధర " * 200)
+    r = client.get("/api/tts", params={"text": "Tomato price today"})
+    assert r.status_code == 400
