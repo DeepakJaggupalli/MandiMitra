@@ -20,6 +20,16 @@ export function warmVoices() {
   synth()?.getVoices()
 }
 
+let warmed = false
+/** On devices without a Telugu voice, get the server's Telugu voice ready before the first tap. */
+export function warmTelugu() {
+  if (warmed) return
+  warmed = true
+  void voicesReady().then((v) => {
+    if (!pickVoice(v, 'te')) fetch('/api/tts/warm', { cache: 'no-store' }).catch(() => undefined)
+  })
+}
+
 function voicesReady(): Promise<SpeechSynthesisVoice[]> {
   const s = synth()
   if (!s) return Promise.resolve([])

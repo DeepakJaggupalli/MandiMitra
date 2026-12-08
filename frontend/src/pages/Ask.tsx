@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { speak, stopSpeaking, warmVoices } from '../speech'
+import { speak, stopSpeaking, warmTelugu, warmVoices } from '../speech'
 import { api, type AskContext, type AskResponse, type Lang } from '../api'
 import { loadJSON, saveJSON, useApp } from '../state'
 import { FmtDate } from '../components/common'
@@ -72,6 +72,7 @@ export function AskPage() {
 
   useEffect(() => {
     warmVoices()
+    if (lang === 'te') warmTelugu()
     return () => {
       recRef.current?.abort()
       stopSpeaking()

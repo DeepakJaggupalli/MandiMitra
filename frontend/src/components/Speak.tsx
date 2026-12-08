@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useApp } from '../state'
-import { speak, stopSpeaking, warmVoices } from '../speech'
+import { speak, stopSpeaking, warmTelugu, warmVoices } from '../speech'
 
 /** Only one thing speaks at a time; every button listens to this. */
 let activeId: string | null = null
@@ -24,10 +24,11 @@ export function SpeakButton({ id, te, en, big = false }: { id: string; te: strin
     const l = (a: string | null) => setSpeaking(a === id)
     listeners.add(l)
     warmVoices()
+    if (lang === 'te') warmTelugu()
     return () => {
       listeners.delete(l)
     }
-  }, [id])
+  }, [id, lang])
 
   const onClick = (e: React.MouseEvent) => {
     e.preventDefault()

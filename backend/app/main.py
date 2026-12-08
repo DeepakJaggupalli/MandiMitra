@@ -55,6 +55,17 @@ def health():
     return {"status": "ok", "data_as_of": s.meta["data_as_of"], "db": get_db().kind, "llm": settings.LLM_ENABLED}
 
 
+@app.get("/api/tts/warm")
+def warm_telugu_voice():
+    """Loads the Telugu voice ahead of the first tap (called by Telugu pages on devices without one)."""
+    try:
+        tts.warm()
+        ready = True
+    except tts.TTSUnavailable:
+        ready = False
+    return Response(f'{{"ready": {str(ready).lower()}}}', media_type="application/json", headers={"Cache-Control": "no-store"})
+
+
 @app.get("/api/tts")
 def speak_telugu(text: str = Query(..., max_length=3000)):
     """Telugu audio for devices without a Telugu voice. Same text -> same audio, so the CDN caches it."""

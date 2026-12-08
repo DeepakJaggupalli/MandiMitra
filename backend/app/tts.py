@@ -91,6 +91,10 @@ def _load():
     return _voice
 
 
+def warm() -> None:
+    _load()
+
+
 def synthesize(text: str) -> tuple[bytes, str]:
     """Telugu text -> (audio bytes, media type). MP3 when the encoder is available, else WAV."""
     voice = _load()
