@@ -10,8 +10,12 @@ farmer decides.
 
 - **Live app:** https://mandimitra-alpha.vercel.app
 - **API docs (OpenAPI):** `/api/docs` on the live app
-- **Project report:** [docs/PROJECT_REPORT.md](docs/PROJECT_REPORT.md) (Word: [docs/MandiMitra_Project_Report.docx](docs/MandiMitra_Project_Report.docx)) · **Slides:** [docs/MandiMitra_Presentation.pptx](docs/MandiMitra_Presentation.pptx)
-- **Design document:** C2-17 Solution Design Document v1.0 (13 Oct 2026)
+- **Documents** (all in [docs/](docs/README.md)):
+  - [Solution Design Document v2.0](docs/SOLUTION_DESIGN.md) (as built; [Word](docs/MandiMitra_Solution_Design_Document_v2.docx), [PDF](docs/MandiMitra_Solution_Design_Document_v2.pdf)) — updates v1.0 of 13 Oct 2026
+  - [Architecture diagram](docs/architecture.svg)
+  - [Project report](docs/PROJECT_REPORT.md) ([Word](docs/MandiMitra_Project_Report.docx), [PDF](docs/MandiMitra_Project_Report.pdf))
+  - [Slides](docs/MandiMitra_Presentation.pptx) ([PDF](docs/MandiMitra_Presentation.pdf)) and [speaker script](docs/PRESENTATION_SCRIPT.md)
+  - [User guide](docs/USER_GUIDE.md) ([Word](docs/MandiMitra_User_Guide.docx), [PDF](docs/MandiMitra_User_Guide.pdf))
 
 > **Data.** Prices are **real AGMARKNET data** (Directorate of Marketing & Inspection, Ministry of Agriculture & Farmers
 > Welfare) from the official data.gov.in API (GODL-India licence): every Andhra Pradesh record for tomato, onion and
@@ -112,21 +116,21 @@ agent action is logged; nothing buys, sells or makes payments.
 ## Current results (backtest on unseen months)
 
 The accuracy report is regenerated on every pipeline run and shown in the app (Dashboard → Accuracy). On **real
-AGMARKNET data** as of 27 Nov 2026, test window 30 Jul – 27 Nov 2026, 9 crop-market series with enough history:
+AGMARKNET data** as of 7 Dec 2026, test window 9 Aug 2026 – 7 Dec 2026, 8 crop-market series with their own backtest:
 
 | Measure | Target | Result |
 |---|---|---|
-| Actual prices inside the 80% range | about 80% | **83%** ✓ |
-| Rise / fall arrows correct | ≥ 6 in 10 | **60%** of 176 arrows shown ✓ (just at the target; an arrow was shown on 18% of days) |
-| Forecast error vs best simple baseline | ≥ 10% lower MAPE | **1.2% lower** (16.8% vs 17.0%) ✗ — LightGBM alone is 4.9% lower |
+| Actual prices inside the 80% range | about 80% | **81%** ✓ |
+| Rise / fall arrows correct | ≥ 6 in 10 | **64%** of 326 arrows shown ✓ (an arrow was shown on 35% of days) |
+| Forecast error vs best simple baseline | ≥ 10% lower MAPE | **4.1% lower** (17.67% vs 18.42%) ✗ — LightGBM alone is 5.2% lower |
 | Assistant test questions | ≥ 85% correct, no made-up numbers | 50 / 50 on the team's set; 37 / 40 on an independent reviewer's fresh set after fixing what it exposed (32 / 40 before) |
-| Daily update reliability | ≥ 95% of days | 24 / 24 tracked days |
+| Daily update reliability | ≥ 95% of days | 31 of 31 tracked days (100%); 35 / 35 runs succeeded |
 | Ease of use (8 of 10 users understand the price card) | field test | pending |
 
-Read these honestly: real tomato prices move a lot within a week (16–23% average error for every model, including "last
-price"), so the 10% improvement target is not met; the design document left the targets to be confirmed with the mentor
-once data quality was known. The model-selection rule was changed once (27 Nov 2026) after this test window had been
-seen, so the 1.2% is optimistic (the earlier rule gave 0.5%); the rule is now frozen and later weeks are a clean test.
+Read these honestly: real tomato prices move a lot within a week (the chosen model at each tomato market is off by
+19–24% on average, and "last price" does about as badly), so the 10% improvement target is not met; the design document
+left the targets to be confirmed with the mentor once data quality was known. The model-selection rule was changed once
+(27 Nov 2026) after the test window of that day had been seen; the rule is now frozen and later weeks are a clean test.
 
 **Independent audit (27 Nov 2026).** Four separate reviewers checked the build against the data:
 - every price the app shows matched the official records (90 / 90 recent day-records recomputed from the raw file, and
@@ -182,7 +186,7 @@ data/processed/           pipeline output served by the API
 data/assistant_eval.json  50 test questions with expected answers
 frontend/                 React + TypeScript PWA
 tests/                    pytest suite
-docs/                     project report (Markdown + Word), slides, API contract, data guide
+docs/                     design document v2, architecture diagram, report, slides + script, user guide, API, data guide
 ```
 
 ## Limits and next steps
