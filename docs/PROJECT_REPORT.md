@@ -4,27 +4,27 @@
 
 - **Programme:** TechBharat AI CoE, Cohort #2 · Problem statement C2-17
 - **Team:** Deepak Jaggupalli, Alasapuri Likhith Srikar
-- **Version:** 1.1 · 8 December 2026
+- **Version:** 1.1 · 9 December 2026
 - **Live app:** https://mandimitra-alpha.vercel.app
 - **Code:** https://github.com/DeepakJaggupalli/MandiMitra
 
-*Data in this report: real AGMARKNET prices up to 7 December 2026, as served by the live app. Word and PDF copies: [MandiMitra_Project_Report.docx](MandiMitra_Project_Report.docx), [PDF](MandiMitra_Project_Report.pdf). All documents: [docs/README.md](README.md).*
+*Data in this report: real AGMARKNET prices up to 8 December 2026, as served by the live app. Word and PDF copies: [MandiMitra_Project_Report.docx](MandiMitra_Project_Report.docx), [PDF](MandiMitra_Project_Report.pdf). All documents: [docs/README.md](README.md).*
 
 ## 1. Summary
 
-MandiMitra ("friend at the market") helps a horticulture farmer in Andhra Pradesh answer two everyday questions: **what is the price today**, and **is it likely to go up or down this week**. It reads the official daily mandi prices (AGMARKNET) for **tomato, onion and banana** at **17 Andhra Pradesh markets**, cleans them, looks 7 days ahead, finds the best nearby market after transport and commission, and explains the answer in simple **Telugu or English**, by text or voice. It only advises; the farmer decides.
+MandiMitra, your personal market assistant (the name means "friend at the market"), helps a horticulture farmer in Andhra Pradesh answer two everyday questions: **what is the price today**, and **is it likely to go up or down this week**. It reads the official daily mandi prices (AGMARKNET) for **tomato, onion and banana** at **17 Andhra Pradesh markets**, cleans them, looks 7 days ahead, finds the best nearby market after transport and commission, and explains the answer in simple **Telugu or English**, by text or voice. It only advises; the farmer decides.
 
 The system is **working and live** at https://mandimitra-alpha.vercel.app. It updates itself twice a day from the Government of India's open data platform (data.gov.in). All the code, data handling and this report are in the GitHub repository https://github.com/DeepakJaggupalli/MandiMitra.
 
-Results on real data (test period 9 August 2026 to 7 December 2026, days the models had not seen):
+Results on real data (test period 10 August 2026 to 8 December 2026, days the models had not seen):
 
 | Measure | Target | Result |
 | --- | --- | --- |
-| Actual prices inside the shown 80% range | About 80% | 81% (met) |
-| Rise / fall arrows correct | At least 6 in 10 | 64% of 326 arrows shown (met; an arrow is shown on 35% of days) |
-| Average error compared with "last price" | At least 10% lower | 4.1% lower (not met). LightGBM alone is 5.2% lower |
+| Actual prices inside the shown 80% range | About 80% | 82% (met) |
+| Rise / fall arrows correct | At least 6 in 10 | 63% of 336 arrows shown (met; an arrow is shown on 36% of days) |
+| Average error compared with "last price" | At least 10% lower | 3.9% lower (not met). LightGBM alone is 5.0% lower |
 | Telugu / English assistant | 85% of test questions right, no made-up numbers | 50 of 50 on our question set; 37 of 40 on an independent reviewer's fresh questions |
-| Daily update reliability | At least 95% of days | 35 of 35 tracked days |
+| Daily update reliability | At least 95% of days | 36 of 36 tracked days |
 | Ease of use | 8 of 10 farmers understand the price card | Field test still to be done |
 
 The main lesson: real tomato prices move a lot within a week, so even the best model is only a little better than assuming "tomorrow's price = today's price". MandiMitra is built to be honest about this. It shows a rise or fall arrow only at markets where its past calls were right at least 6 times in 10, and otherwise says **"can't say for sure"** and shows the likely price range.
@@ -62,7 +62,7 @@ These are the objectives from our Solution Design Document (13 October 2026) and
 | Objective | How we show it | Status |
 | --- | --- | --- |
 | Bring daily prices for the selected crops and markets into one clean place | Automatic update twice a day; date and source on every screen | Done (real AGMARKNET data) |
-| Predict a short-term price range, not a single "guaranteed" price | Most likely price, range and confidence; backtest against simple methods | Done; range is honest (81% coverage); accuracy gain smaller than hoped |
+| Predict a short-term price range, not a single "guaranteed" price | Most likely price, range and confidence; backtest against simple methods | Done; range is honest (82% coverage); accuracy gain smaller than hoped |
 | Compare markets on the money the farmer takes home | Markets ranked by net price after transport, commission and handling | Done (within 200 km, editable costs) |
 | Explain every result in simple words | Top reasons for each forecast | Done (shown only when the explaining model made the forecast) |
 | Easy to use in Telugu, by voice or text, on a basic phone | Telugu-first app, voice questions, spoken answers, works offline | Done; field test pending |
@@ -82,6 +82,7 @@ These are the objectives from our Solution Design Document (13 October 2026) and
 | 7 Dec 2026 | Project report and slides | This report and the presentation, built from the live data. |
 | 8 Dec 2026 | Telugu voice and mic | Phones and computers without a Telugu voice were reading Telugu answers in English. The server now speaks Telugu (Piper, with an AI4Bharat voice) when the device has none. The mic now waits for the whole question and shows the text for checking before it is sent. |
 | 8 Dec 2026 | Solution Design Document v2.0 | The design document rewritten as built, with the architecture diagram, a user guide and a speaker script. |
+| 9 Dec 2026 | Simpler home screen | Tiles grouped under one heading per crop, so the crop name is not repeated on every tile; the market name gets the full tile width. New tagline: "Your personal market assistant". |
 
 ## 6. Data
 
@@ -134,18 +135,18 @@ Two markets were renamed inside AGMARKNET and are joined into one series after c
 
 ### 6.4 Data quality today
 
-Raw records: 20,642. Clean daily prices used: 11,994. Duplicates removed: 243. Repeated (frozen) reports left out: 384. Records held for admin review: 26.
+Raw records: 20,665. Clean daily prices used: 12,009. Duplicates removed: 243. Repeated (frozen) reports left out: 385. Records held for admin review: 26.
 
 | Check | Result | Detail |
 | --- | --- | --- |
 | All crop-market pairs have data | Pass | 17 of 17 pairs |
 | Data is fresh | Needs attention | 1 series older than 3 days |
-| Missing days below 15% | Needs attention | worst 76.8% |
+| Missing days below 15% | Needs attention | worst 76.3% |
 | At least 3 years of history | Needs attention | shortest 22 days |
 | Flagged records reviewed | Needs attention | 26 waiting for admin review |
-| No market price frozen at the source | Needs attention | tomato/kuppam: same price for 72 reports since 2026-08-18 |
+| No market price frozen at the source | Needs attention | tomato/kuppam: same price for 73 reports since 2026-08-18 |
 
-5 checks need attention. Each is a real limit of the source, not a fault in the pipeline: Kuppam's feed is frozen, so its last real price is from 18 August 2026; Yerraguntla (onion) has reported on only 32 days so far; older years have gaps at several markets; and 26 unusual records are waiting for an admin to accept or exclude them.
+5 checks need attention. Each is a real limit of the source, not a fault in the pipeline: Kuppam's feed is frozen, so its last real price is from 18 August 2026; Yerraguntla (onion) has reported on only 33 days so far; older years have gaps at several markets; and 26 unusual records are waiting for an admin to accept or exclude them.
 
 ### 6.5 Daily refresh and the Mumbai relay
 
@@ -165,11 +166,11 @@ A GitHub Actions job runs the whole pipeline at 09:30 and 18:00 IST. Each run re
 
 ### 7.2 How we test
 
-We test the honest way. Models are trained on older data. The model choice and the range settings are decided on a calibration period: forecasts made from 11 April 2026 to 2 August 2026, so that even the 7-day-ahead ones land before the test period starts. The reported accuracy is measured on the last 120 days (9 August 2026 to 7 December 2026), which no model has seen. The audit confirmed that no feature or model uses future prices. Today's live forecast uses the same rule on the most recent 240 days.
+We test the honest way. Models are trained on older data. The model choice and the range settings are decided on a calibration period: forecasts made from 12 April 2026 to 3 August 2026, so that even the 7-day-ahead ones land before the test period starts. The reported accuracy is measured on the last 120 days (10 August 2026 to 8 December 2026), which no model has seen. The audit confirmed that no feature or model uses future prices. Today's live forecast uses the same rule on the most recent 240 days.
 
 ### 7.3 Price range
 
-Each forecast comes with a range meant to contain the real price about 8 times in 10. The range is built from the model's past errors and widens when prices have been unstable. On unseen days, 81% of actual prices fell inside it.
+Each forecast comes with a range meant to contain the real price about 8 times in 10. The range is built from the model's past errors and widens when prices have been unstable. On unseen days, 82% of actual prices fell inside it.
 
 ### 7.4 Rise and fall arrows are earned
 
@@ -203,7 +204,7 @@ Guardrails for all agents:
 
 ### 9.1 Phone: the farmer view
 
-The home screen is a set of small tiles, one per crop and market: today's price per quintal, and the next 7 days as "may rise", "may fall" or "can't say for sure". A star keeps a market at the top as a favourite, and the speaker button reads the price aloud in Telugu on any phone or computer. Tapping a tile shows today's price (with every variety's price), the next 7 days, a short selling tip and a Listen button; min and max, reasons and a chart are folded under "More details". If a market's price is old or frozen, the tile says so. The app installs like a phone app, works on slow networks, and shows the last loaded prices offline.
+The home screen is a set of small tiles grouped under one heading per crop (for example "Tomato · 10 markets"), so the crop name is not repeated. Each tile shows one market: today's price per quintal, and the next 7 days as "may rise", "may fall" or "can't say for sure". A star keeps a market at the top as a favourite, and the speaker button reads the price aloud in Telugu on any phone or computer. Tapping a tile shows today's price (with every variety's price), the next 7 days, a short selling tip and a Listen button; min and max, reasons and a chart are folded under "More details". If a market's price is old or frozen, the tile says so. The app installs like a phone app, works on slow networks, and shows the last loaded prices offline.
 
 <img src="img/phone_home.png" width="240" alt="Phone screens (English mode): home tiles; a forecast with an earned arrow; a market whose official price stopped updating."> <img src="img/phone_forecast.png" width="240" alt="Phone screens (English mode): home tiles; a forecast with an earned arrow; a market whose official price stopped updating."> <img src="img/phone_frozen.png" width="240" alt="Phone screens (English mode): home tiles; a forecast with an earned arrow; a market whose official price stopped updating.">
 
@@ -213,9 +214,9 @@ The home screen is a set of small tiles, one per crop and market: today's price 
 
 On a computer the site uses the full screen: a top menu, all market tiles on the left, and the selected market's full details on the right — price card, next 7 days, a chart with 7-day, 30-day, 90-day and 1-year views, reasons, and every market for that crop.
 
-<img src="img/desktop_home.png" width="900" alt="Desktop: every market on the left; the selected market (Palamaner) in full on the right, with its earned "may fall" arrow.">
+<img src="img/desktop_home.png" width="900" alt="Desktop: every market on the left, grouped by crop; the selected market (Palamaner) in full on the right.">
 
-*Desktop: every market on the left; the selected market (Palamaner) in full on the right, with its earned "may fall" arrow.*
+*Desktop: every market on the left, grouped by crop; the selected market (Palamaner) in full on the right.*
 
 ### 9.3 Ask MandiMitra (assistant)
 
@@ -284,9 +285,9 @@ Cost: everything runs on free tiers (Vercel Hobby, GitHub Actions, data.gov.in, 
 | Measure | Target | Result | Status |
 | --- | --- | --- | --- |
 | Data pipeline reliability | Daily update succeeds on at least 95% of days | 31 of 31 tracked days (100%) | Pass |
-| Forecast accuracy vs simple baseline | At least 10% lower MAPE on unseen months | 4.1% lower MAPE (17.67% vs 18.42%) | Not yet |
-| Honest price range | About 80% of actual prices inside the range | 81% | Pass |
-| Direction of movement (up / down) | Correct at least 6 times in 10 | 64% of 326 up/down calls shown on unseen days (a call was shown on 35% of days; otherwise 'no clear trend') | Pass |
+| Forecast accuracy vs simple baseline | At least 10% lower MAPE on unseen months | 3.9% lower MAPE (17.55% vs 18.27%) | Not yet |
+| Honest price range | About 80% of actual prices inside the range | 82% | Pass |
+| Direction of movement (up / down) | Correct at least 6 times in 10 | 63% of 336 up/down calls shown on unseen days (a call was shown on 36% of days; otherwise 'no clear trend') | Pass |
 | Telugu assistant | At least 85% of test questions right, no made-up numbers | 50 / 50 on the team's set; 37 / 40 on fresh questions | Pass |
 | Ease of use | At least 8 of 10 farmers / RSK staff understand the price card | Field test pending | Pending |
 
@@ -294,43 +295,43 @@ Cost: everything runs on free tiers (Vercel Hobby, GitHub Actions, data.gov.in, 
 
 | Model | Average error (MAPE) |
 | --- | --- |
-| Last price | 18.42% |
-| Same as last week | 26.21% |
-| 7-day average | 22.25% |
-| SARIMA | 18.55% |
-| LightGBM | 17.47% |
-| Chosen by the selection rule | 17.67% |
+| Last price | 18.27% |
+| Same as last week | 26.11% |
+| 7-day average | 22.23% |
+| SARIMA | 18.41% |
+| LightGBM | 17.36% |
+| Chosen by the selection rule | 17.55% |
 
 ### 11.3 Error by days ahead (MAPE %)
 
 | Days ahead | Last price | SARIMA | LightGBM | Chosen |
 | --- | --- | --- | --- | --- |
-| 1 | 9.2 | 9.4 | 8.86 | 9.14 |
-| 2 | 13.78 | 13.83 | 13.06 | 13.21 |
-| 3 | 16.7 | 16.84 | 16.02 | 16.02 |
-| 4 | 19.08 | 19.25 | 18.11 | 18.19 |
-| 5 | 21.35 | 21.61 | 20.38 | 20.46 |
-| 6 | 23.63 | 23.74 | 22.34 | 22.64 |
-| 7 | 25.89 | 25.85 | 24.15 | 24.69 |
+| 1 | 9.17 | 9.35 | 8.8 | 9.08 |
+| 2 | 13.53 | 13.58 | 12.8 | 12.99 |
+| 3 | 16.5 | 16.66 | 15.78 | 15.83 |
+| 4 | 18.9 | 19.08 | 18.16 | 18.14 |
+| 5 | 21.22 | 21.47 | 20.28 | 20.32 |
+| 6 | 23.49 | 23.61 | 22.17 | 22.48 |
+| 7 | 25.78 | 25.81 | 24.14 | 24.66 |
 
 ### 11.4 Markets with their own backtest
 
 | Crop | Market | Error of chosen model | Model used today | Range coverage | Arrows shown |
 | --- | --- | --- | --- | --- | --- |
-| Banana | Ambajipeta | 8.39% | LightGBM | 82% | Yes (73/118 right) |
+| Banana | Ambajipeta | 8.38% | LightGBM | 82% | Yes (72/118 right) |
 | Banana | Ravulapalem | 8.69% | Last price | 81% | No |
-| Tomato | Kalikiri | 19.67% | LightGBM | 82% | Yes (105/153 right) |
-| Tomato | Madanapalle | 19.78% | Last price | 80% | No |
-| Tomato | Mulakalacheruvu | 20.24% | LightGBM | 82% | Yes (70/113 right) |
-| Tomato | Palamaner | 20.2% | LightGBM | 75% | Yes (93/139 right) |
-| Tomato | Punganur | 19.18% | SARIMA | 86% | No |
-| Tomato | Valmikipuram | 24.22% | LightGBM | 85% | Yes (104/161 right) |
+| Tomato | Kalikiri | 19.59% | LightGBM | 82% | Yes (104/154 right) |
+| Tomato | Madanapalle | 19.66% | Last price | 80% | No |
+| Tomato | Mulakalacheruvu | 20.1% | LightGBM | 81% | Yes (75/123 right) |
+| Tomato | Palamaner | 20.05% | LightGBM | 76% | Yes (93/142 right) |
+| Tomato | Punganur | 18.98% | SARIMA | 86% | No |
+| Tomato | Valmikipuram | 23.96% | LightGBM | 86% | Yes (103/159 right) |
 
 ### 11.5 What the numbers mean
 
 - The ranges are honest: about 8 in 10 real prices fall inside them, as promised.
 - The arrows meet the target of 6 in 10, but only because the app refuses to show an arrow where it has not earned one. On most days it says "can't say for sure".
-- The average error target is not met. Real tomato prices move a lot: averaged over the 7 days ahead, the chosen model at each tomato market is off by 19–24%, and "last price" does about as badly. LightGBM is 5.2% better than "last price" overall, but the selection rule picks it only where it was clearly better, so the end result is 4.1% better.
+- The average error target is not met. Real tomato prices move a lot: averaged over the 7 days ahead, the chosen model at each tomato market is off by 19–24%, and "last price" does about as badly. LightGBM is 5.0% better than "last price" overall, but the selection rule picks it only where it was clearly better, so the end result is 3.9% better.
 - The model-selection rule was changed once (27 November 2026) after this test window had been seen; the earlier rule scored 0.5%. The figure is therefore slightly optimistic. The rule is now frozen, so the coming weeks are a clean test.
 - The design document said the targets would be confirmed with the mentor once data quality was known; these results are the basis for that conversation.
 
@@ -399,23 +400,23 @@ Next steps:
 
 | Crop | Market | District | Days reported | Missing days | Price followed |
 | --- | --- | --- | --- | --- | --- |
-| Banana | Ambajipeta | Dr. B.R. Ambedkar Konaseema | 1180 | 34.5% | Banana - Ripe |
-| Banana | Ravulapalem | Dr. B.R. Ambedkar Konaseema | 1219 | 32.4% | Median of main varieties |
-| Banana | Railway Koduru | Tirupati | 119 | 13.1% | Medium |
-| Banana | Siddavatam | YSR Kadapa | 118 | 13.9% | Medium |
-| Banana | Tiruchanur (Tirupati) | Tirupati | 60 | 56.5% | Banana - Ripe |
+| Banana | Ambajipeta | Dr. B.R. Ambedkar Konaseema | 1181 | 34.5% | Banana - Ripe |
+| Banana | Ravulapalem | Dr. B.R. Ambedkar Konaseema | 1220 | 32.3% | Median of main varieties |
+| Banana | Railway Koduru | Tirupati | 120 | 13% | Medium |
+| Banana | Siddavatam | YSR Kadapa | 119 | 13.8% | Medium |
+| Banana | Tiruchanur (Tirupati) | Tirupati | 61 | 56.1% | Banana - Ripe |
 | Onion | Kurnool | Kurnool | 814 | 47.2% | Local |
-| Onion | Yerraguntla | YSR Kadapa | 32 | 76.8% | Local |
-| Tomato | B. Kothakota | Annamayya | 186 | 2.1% | Local |
-| Tomato | Kalikiri | Annamayya | 1389 | 22.1% | Daily price (labels vary) |
+| Onion | Yerraguntla | YSR Kadapa | 33 | 76.3% | Local |
+| Tomato | B. Kothakota | Annamayya | 187 | 2.1% | Local |
+| Tomato | Kalikiri | Annamayya | 1390 | 22% | Daily price (labels vary) |
 | Tomato | Kuppam | Chittoor | 15 | 34.8% | Tomato |
-| Tomato | Madanapalle | Annamayya | 1162 | 29.6% | Local |
-| Tomato | Mulakalacheruvu | Annamayya | 1017 | 43.6% | Local |
-| Tomato | Palamaner | Chittoor | 949 | 47.3% | Daily price (labels vary) |
-| Tomato | Pattikonda | Kurnool | 840 | 53.3% | Local |
-| Tomato | Punganur | Annamayya | 1447 | 19.7% | Hybrid |
-| Tomato | Valmikipuram | Annamayya | 1264 | 29.9% | Daily price (labels vary) |
-| Tomato | V. Kota | Chittoor | 183 | 4.7% | Other |
+| Tomato | Madanapalle | Annamayya | 1163 | 29.6% | Local |
+| Tomato | Mulakalacheruvu | Annamayya | 1018 | 43.5% | Local |
+| Tomato | Palamaner | Chittoor | 950 | 47.3% | Daily price (labels vary) |
+| Tomato | Pattikonda | Kurnool | 841 | 53.3% | Local |
+| Tomato | Punganur | Annamayya | 1448 | 19.7% | Hybrid |
+| Tomato | Valmikipuram | Annamayya | 1265 | 29.8% | Daily price (labels vary) |
+| Tomato | V. Kota | Chittoor | 184 | 4.7% | Other |
 
 ## Appendix B. Other crops a farmer can add
 

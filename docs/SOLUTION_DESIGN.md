@@ -4,16 +4,16 @@
 
 - **Programme:** TechBharat AI CoE, Cohort #2 · Problem statement C2-17
 - **Team:** Deepak Jaggupalli, Alasapuri Likhith Srikar
-- **Version:** 2.0 (as built) · 8 December 2026 · updates v1.0 of 13 October 2026
+- **Version:** 2.0 (as built) · 9 December 2026 · updates v1.0 of 13 October 2026
 - **Status:** Built and live; field test pending
 - **Live app:** https://mandimitra-alpha.vercel.app
 - **Code:** https://github.com/DeepakJaggupalli/MandiMitra
 
-*Data in this document: real AGMARKNET prices up to 7 December 2026. Word and PDF copies: [MandiMitra_Solution_Design_Document_v2.docx](MandiMitra_Solution_Design_Document_v2.docx), [PDF](MandiMitra_Solution_Design_Document_v2.pdf). All documents: [docs/README.md](README.md).*
+*Data in this document: real AGMARKNET prices up to 8 December 2026. Word and PDF copies: [MandiMitra_Solution_Design_Document_v2.docx](MandiMitra_Solution_Design_Document_v2.docx), [PDF](MandiMitra_Solution_Design_Document_v2.pdf). All documents: [docs/README.md](README.md).*
 
 ## About this version
 
-Version 1.0 of this document (13 October 2026) was the plan agreed before development. This version 2.0 keeps the same ten sections and records **what we actually built, what changed and why**. Results use real AGMARKNET data up to 7 December 2026, the same numbers the live app shows.
+Version 1.0 of this document (13 October 2026) was the plan agreed before development. This version 2.0 keeps the same ten sections and records **what we actually built, what changed and why**. Results use real AGMARKNET data up to 8 December 2026, the same numbers the live app shows.
 
 **The design in one paragraph.** MandiMitra reads the official daily mandi prices (AGMARKNET, through the data.gov.in API) for tomato, onion and banana at 17 Andhra Pradesh markets. Twice a day it collects and cleans them, predicts a 7-day price range, compares nearby markets on the money the farmer takes home after transport and commission, and explains the answer in simple Telugu or English, by text or voice. It only advises; the farmer decides. It is live at https://mandimitra-alpha.vercel.app.
 
@@ -56,8 +56,8 @@ The real data confirms the problem: tomato prices at nearby yards often differ b
 
 | # | Objective | How we show it | Status |
 | --- | --- | --- | --- |
-| 1 | Daily prices for the selected crops and markets in one clean place | Automatic update twice a day; date and source on every screen | Done. 35 of 35 tracked runs succeeded |
-| 2 | A 7-day price range instead of a single "guaranteed" price | Better than the simple baseline; about 8 in 10 prices inside the range | Range: 81% inside (met). Error 4.1% lower than "last price" (target 10%, not met) |
+| 1 | Daily prices for the selected crops and markets in one clean place | Automatic update twice a day; date and source on every screen | Done. 36 of 36 tracked runs succeeded |
+| 2 | A 7-day price range instead of a single "guaranteed" price | Better than the simple baseline; about 8 in 10 prices inside the range | Range: 82% inside (met). Error 3.9% lower than "last price" (target 10%, not met) |
 | 3 | Compare markets on money in hand | Markets ranked by net price after transport and commission | Done, within 200 km, costs editable |
 | 4 | Explain every result simply | Top 3 reasons per forecast; 8 of 10 test users understand | Reasons done (for LightGBM forecasts); user test pending |
 | 5 | Telugu, voice or text, on a basic phone | At least 85% of about 50 test questions right | 50 of 50 on our set; 37 of 40 on an independent reviewer's questions |
@@ -84,7 +84,7 @@ Design principles kept from v1.0: use existing public data; show ranges, never g
 
 | # | Feature | As built | Status |
 | --- | --- | --- | --- |
-| 1 | Daily price board | Modal price per quintal on a tile per crop and market; min, max and every variety's price on the detail page; date and source shown | Done |
+| 1 | Daily price board | Modal price per quintal on small tiles grouped by crop, one tile per market; min, max and every variety's price on the detail page; date and source shown | Done |
 | 2 | Trend view | Chart with 7-day, 30-day, 90-day and 1-year views; plain trend labels ("rising", "falling", "up and down") | Done |
 | 3 | 7-day price range | Most likely price, 80% range, confidence level; arrow only where earned | Done |
 | 4 | Best market finder | Markets within 200 km ranked by money in hand per quintal for the farmer's quantity and pickup town or GPS; map | Done |
@@ -112,7 +112,7 @@ As planned, AI is used only where simple rules are not enough, every model has a
 | Component | v1.0 plan | As built |
 | --- | --- | --- |
 | Forecasting | Baselines, SARIMA, LightGBM; best model per crop kept | Last price, same as last week, 7-day average, SARIMA (statsmodels) and LightGBM per crop and per day ahead. Chosen per market on a calibration period; tested on 120 unseen days |
-| Price range | Conformal / quantile ranges (MAPIE) | Split-conformal 80% ranges from past errors, in our own code; they widen when prices are unstable. 81% of unseen prices fell inside |
+| Price range | Conformal / quantile ranges (MAPIE) | Split-conformal 80% ranges from past errors, in our own code; they widen when prices are unstable. 82% of unseen prices fell inside |
 | Rise / fall arrows | Not in v1.0 | Shown only where the model's past weekly calls (beyond ±3%) were right at least 6 in 10, with at least 15 calls |
 | Explanation | SHAP for LightGBM | TreeSHAP values grouped into plain topics (momentum, level, season, rain, other markets, stability) |
 | Unusual movement | Rolling statistics and Isolation Forest (PyOD) | Rolling statistics confirmed by scikit-learn Isolation Forest; drafted as warnings for officer approval |
@@ -158,7 +158,7 @@ As planned, AI is used only where simple rules are not enough, every model has a
 
 ### 4.1 Data quality as handled
 
-- Raw records 20,642; clean daily prices 11,994; duplicates removed 243; frozen repeats left out 384; records waiting for review 26.
+- Raw records 20,665; clean daily prices 12,009; duplicates removed 243; frozen repeats left out 385; records waiting for review 26.
 - Names matched to the exact AGMARKNET names; two renamed markets joined after checking the price level; a sub-yard that copies another yard's numbers treated as one market.
 - One consistent price per market and day: the main variety where one dominates, the median where several are reported every day.
 - A price repeated unchanged for 15 or more reports is treated as a stopped feed (Kuppam since 18 August 2026): no forecast, left out of comparisons.
@@ -171,7 +171,7 @@ As planned, AI is used only where simple rules are not enough, every model has a
 - The data.gov.in key, relay token and login signing key live only in GitHub and Vercel secret stores, never in the code.
 - HTTPS everywhere. Follows the DPDP Act 2023 principles of consent, purpose and minimum data.
 
-**Data plan outcome.** We collected daily history since 2022 for the three crops. Models are trained on older data, chosen on a calibration period (from 11 April 2026) and measured on the last 120 days (9 August 2026 to 7 December 2026), which no model had seen.
+**Data plan outcome.** We collected daily history since 2022 for the three crops. Models are trained on older data, chosen on a calibration period (from 12 April 2026) and measured on the last 120 days (10 August 2026 to 8 December 2026), which no model had seen.
 
 ## 5. Solution architecture
 
@@ -237,7 +237,7 @@ Scope as delivered: tomato, onion and banana at 17 Andhra Pradesh markets (tomat
 
 | # | Feature | Status |
 | --- | --- | --- |
-| M1 | Data pipeline: daily fetch, cleaning, name and unit matching, quality report | Done (twice daily; 35 of 35 runs ok) |
+| M1 | Data pipeline: daily fetch, cleaning, name and unit matching, quality report | Done (twice daily; 36 of 36 runs ok) |
 | M2 | Price and trend board with source and date | Done |
 | M3 | 7-day range forecast, baseline and ML compared | Done |
 | M4 | Market comparison by net price | Done |
@@ -259,13 +259,13 @@ Scope as delivered: tomato, onion and banana at 17 Andhra Pradesh markets (tomat
 | Measure | Target | Result | Status |
 | --- | --- | --- | --- |
 | Data pipeline reliability | Daily update succeeds on at least 95% of days | 31 of 31 tracked days (100%) | Met |
-| Forecast accuracy vs simple baseline | At least 10% lower MAPE on unseen months | 4.1% lower MAPE (17.67% vs 18.42%) | Not met |
-| Honest price range | About 80% of actual prices inside the range | 81% | Met |
-| Direction of movement (up / down) | Correct at least 6 times in 10 | 64% of 326 up/down calls shown on unseen days (a call was shown on 35% of days; otherwise 'no clear trend') | Met |
+| Forecast accuracy vs simple baseline | At least 10% lower MAPE on unseen months | 3.9% lower MAPE (17.55% vs 18.27%) | Not met |
+| Honest price range | About 80% of actual prices inside the range | 82% | Met |
+| Direction of movement (up / down) | Correct at least 6 times in 10 | 63% of 336 up/down calls shown on unseen days (a call was shown on 36% of days; otherwise 'no clear trend') | Met |
 | Telugu assistant | At least 85% right, no made-up numbers | 50 / 50 on our set; 37 / 40 on fresh questions | Met |
 | Ease of use | At least 8 of 10 farmers / RSK staff understand the price card | Field test not done yet | Pending |
 
-What the numbers mean: the ranges are honest, and the arrows meet the 6-in-10 target because the app refuses to show an arrow where it has not earned one (it shows one on 35% of days; markets with arrows today: Ambajipeta, Kalikiri, Mulakalacheruvu, Palamaner, Valmikipuram). The error target is not met: real prices move a lot, so the chosen model is off by about 9% one day ahead and 25% seven days ahead. LightGBM alone is 5.2% better than "last price"; with the selection rule the result is 4.1%. The rule was changed once after the test window had been seen and is now frozen, so the coming weeks are a clean test. The biggest expected gain is from arrival quantities.
+What the numbers mean: the ranges are honest, and the arrows meet the 6-in-10 target because the app refuses to show an arrow where it has not earned one (it shows one on 36% of days; markets with arrows today: Ambajipeta, Kalikiri, Mulakalacheruvu, Palamaner, Valmikipuram). The error target is not met: real prices move a lot, so the chosen model is off by about 9% one day ahead and 25% seven days ahead. LightGBM alone is 5.0% better than "last price"; with the selection rule the result is 3.9%. The rule was changed once after the test window had been seen and is now frozen, so the coming weeks are a clean test. The biggest expected gain is from arrival quantities.
 
 ### 7.4 Future scope and out of scope (unchanged)
 
@@ -307,7 +307,7 @@ Future: more crops, markets and states once accuracy is proven; WhatsApp, SMS an
 | 2 | Approved data sources and API access | data.gov.in AGMARKNET API with our key; Open-Meteo; OpenStreetMap | Confirm |
 | 3 | Forecast horizon: 7 or 14 days | 7 days. Error already grows from 9% (day 1) to 25% (day 7) | Confirm |
 | 4 | Focus: farmer, FPO or both | Farmer first (tile view); FPO tools included | Confirm |
-| 5 | Minimum accuracy for a pilot | Propose: range coverage about 80% (now 81%) and arrows right at least 6 in 10 (now 64%); re-measure error after arrivals are added | Decide |
+| 5 | Minimum accuracy for a pilot | Propose: range coverage about 80% (now 82%) and arrows right at least 6 in 10 (now 63%); re-measure error after arrivals are added | Decide |
 | 6 | Partner FPO or RSK for field testing | Needed for the ease-of-use test and the cost survey | Decide |
 | 7 | Hosted language model for the PoC | Not needed: templates scored 50 / 50 | Confirm |
 

@@ -2,7 +2,7 @@
 
 **AI-powered market intelligence for horticulture farmers** (TechBharat AI CoE, Cohort #2, problem statement C2-17).
 
-MandiMitra ("friend at the market") turns daily mandi data into simple selling advice for **tomato, onion and banana** in
+MandiMitra, your personal market assistant (the name means "friend at the market"), turns daily mandi data into simple selling advice for **tomato, onion and banana** in
 **17 Andhra Pradesh markets** that report these crops to AGMARKNET: today's price, whether the price is likely to rise or
 fall in the next 7 days (only where the model has proven it can tell), a **7-day price range**, the **best nearby market
 after transport and commission**, and the **reasons**, in **Telugu or English**, by voice or text. It only advises; the

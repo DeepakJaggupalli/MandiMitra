@@ -1,14 +1,14 @@
 # MandiMitra — presentation script
 
-Speaker script for [MandiMitra_Presentation.pptx](MandiMitra_Presentation.pptx) (also in the slides' speaker notes). 16 slides, about 9 minutes. Numbers are from the data of 7 December 2026, the same as the slides; both are rebuilt together.
+Speaker script for [MandiMitra_Presentation.pptx](MandiMitra_Presentation.pptx) (also in the slides' speaker notes). 16 slides, about 9 minutes. Numbers are from the data of 8 December 2026, the same as the slides; both are rebuilt together.
 
 ## Slide 1: Title
 
-Good morning. We are Deepak Jaggupalli and Alasapuri Likhith Srikar, problem statement C2-17. Our project is MandiMitra, which means "friend at the market". It helps horticulture farmers in Andhra Pradesh with three things: today's price, whether the price may rise or fall in the next 7 days, and which market gives them more money. It works in Telugu or English, by voice or text, and it is live today on real government price data.
+Good morning. We are Deepak Jaggupalli and Alasapuri Likhith Srikar, problem statement C2-17. Our project is MandiMitra, your personal market assistant; the name means "friend at the market". It helps horticulture farmers in Andhra Pradesh with three things: today's price, whether the price may rise or fall in the next 7 days, and which market gives them more money. It works in Telugu or English, by voice or text, and it is live today on real government price data.
 
 ## Slide 2: The problem
 
-Tomato, onion and banana can't wait in storage. When and where a farmer sells decides their income, but most farmers still depend on a phone call to a trader. Public price data exists, but it is scattered, it only shows the past, and it isn't in Telugu. Look at the right side: on 7 December 2026, tomato was ₹1,000 a quintal in Pattikonda and ₹1,800 in Madanapalle, on the same day. On a 20-quintal lot, that gap is worth up to ₹16,000 before transport. That's the gap we want to close.
+Tomato, onion and banana can't wait in storage. When and where a farmer sells decides their income, but most farmers still depend on a phone call to a trader. Public price data exists, but it is scattered, it only shows the past, and it isn't in Telugu. Look at the right side: on 8 December 2026, tomato was ₹1,100 a quintal in Pattikonda and ₹1,900 in Madanapalle, on the same day. On a 20-quintal lot, that gap is worth up to ₹16,000 before transport. That's the gap we want to close.
 
 ## Slide 3: What MandiMitra does
 
@@ -20,7 +20,7 @@ We submitted our design document on 13 October. The first complete version was r
 
 ## Slide 5: Phone view
 
-Our mentor told us the first phone screen was too crowded. So now there is one small tile per crop and market: today's price, and the next 7 days as "may rise", "may fall" or "can't say for sure". A star keeps favourite markets on top. The speaker button reads the price aloud in Telugu on any phone or laptop; if the device has no Telugu voice, our server speaks it. The mic waits for the whole question and shows the words before sending. Everything else is one tap away.
+Our mentor told us the first phone screen was too crowded. So now the tiles are grouped by crop, with one small tile per market: today's price, and the next 7 days as "may rise", "may fall" or "can't say for sure". A star keeps favourite markets on top. The speaker button reads the price aloud in Telugu on any phone or laptop; if the device has no Telugu voice, our server speaks it. The mic waits for the whole question and shows the words before sending. Everything else is one tap away.
 
 ## Slide 6: Desktop view
 
@@ -28,7 +28,7 @@ On a computer, extension staff and FPOs see everything at once. All markets are 
 
 ## Slide 7: Real data
 
-All prices are real AGMARKNET data from the Government of India's open data platform. We pulled every Andhra Pradesh record for our three crops since 1 January 2022. That's 20,642 records, cleaned into 11,994 daily prices across 17 markets, refreshed automatically twice a day. We chose markets based on which ones actually report: some markets from our design, like Anantapur and Vijayawada, don't report these crops. Also, data.gov.in blocks servers outside India, so our daily update goes through a small, locked relay in Mumbai.
+All prices are real AGMARKNET data from the Government of India's open data platform. We pulled every Andhra Pradesh record for our three crops since 1 January 2022. That's 20,665 records, cleaned into 12,009 daily prices across 17 markets, refreshed automatically twice a day. We chose markets based on which ones actually report: some markets from our design, like Anantapur and Vijayawada, don't report these crops. Also, data.gov.in blocks servers outside India, so our daily update goes through a small, locked relay in Mumbai.
 
 ## Slide 8: Making the data trustworthy
 
@@ -48,7 +48,7 @@ We test the honest way. We choose the model and set the ranges on one period, th
 
 ## Slide 12: Results
 
-Here are the results on those unseen days. 81% of real prices fell inside our range, so the ranges are honest. 64% of arrows were right, which meets the target, because the app stays quiet when it isn't sure. The assistant got all 50 test questions right, and 35 of 35 automatic updates succeeded. One target we did not meet: our error is only 4.1% lower than using the last price, against a 10% goal. Tomato prices swing a lot within a week; across the tomato markets the chosen model is off by 19–24% on average. The missing signal is arrival quantities, meaning how much produce reaches the market, and that is our next step.
+Here are the results on those unseen days. 82% of real prices fell inside our range, so the ranges are honest. 63% of arrows were right, which meets the target, because the app stays quiet when it isn't sure. The assistant got all 50 test questions right, and 36 of 36 automatic updates succeeded. One target we did not meet: our error is only 3.9% lower than using the last price, against a 10% goal. Tomato prices swing a lot within a week; across the tomato markets the chosen model is off by 19–24% on average. The missing signal is arrival quantities, meaning how much produce reaches the market, and that is our next step.
 
 ## Slide 13: Independent audit
 

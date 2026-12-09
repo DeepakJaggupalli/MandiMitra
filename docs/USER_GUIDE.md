@@ -4,7 +4,7 @@
 
 - **App:** https://mandimitra-alpha.vercel.app
 - **For:** Farmers, FPOs, extension / RSK staff and admins
-- **Version:** 1.0 · 8 December 2026
+- **Version:** 1.0 · 9 December 2026
 
 *Word and PDF copies: [MandiMitra_User_Guide.docx](MandiMitra_User_Guide.docx), [PDF](MandiMitra_User_Guide.pdf). All documents: [docs/README.md](README.md).*
 
@@ -22,7 +22,7 @@ Every price in the app is the official AGMARKNET price, with its date and source
 
 *Home tiles, and a tile opened to show the next 7 days.*
 
-- Each tile shows one crop at one market: **today's price per quintal** and the **next 7 days**: "may rise", "may fall" or "can't say for sure".
+- Tiles are grouped by crop under a heading such as "🍅 Tomato · 10 markets". Each tile shows one market: **today's price per quintal** and the **next 7 days**: "may rise", "may fall" or "can't say for sure".
 - Use **All, Tomato, Onion, Banana** to filter the tiles.
 - Tap **☆** to keep a market at the top as a favourite.
 - Tap **🔊** to hear the price. ⏳ means the Telugu audio is being prepared (the first time can take a few seconds); tap ⏹ to stop.
