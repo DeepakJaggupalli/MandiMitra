@@ -1031,7 +1031,7 @@ details summary {
 .tile-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 4px; }
 .tile-name { font-weight: 700; font-size: 0.95rem; line-height: 1.25; min-width: 0; }
 .tile-name small { display: block; font-weight: 500; color: var(--muted); font-size: 0.85rem; }
-.tile-name-market { font-size: 1rem; overflow-wrap: anywhere; }
+.tile-name-market { font-size: 0.95rem; overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; }
 .crop-group + .crop-group { margin-top: 6px; }
 .crop-group-title { display: flex; align-items: baseline; gap: 6px; font-size: 1rem; font-weight: 700; color: var(--green-dark);
   margin: 12px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
