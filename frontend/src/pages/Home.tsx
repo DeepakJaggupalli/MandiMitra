@@ -28,12 +28,14 @@ export function DirectionPill({ direction, point }: { direction: OverviewRow['di
   )
 }
 
-function Tile({ r, asOf, lang, onSelect, active }: {
+function Tile({ r, asOf, lang, onSelect, active, showCrop = true }: {
   r: OverviewRow
   asOf: string
   lang: Lang
   onSelect?: () => void
   active?: boolean
+  /** false inside a crop group, where the group heading already names the crop */
+  showCrop?: boolean
 }) {
   const { t, crop, market, cropName, marketName } = useApp()
   const old = r.date !== asOf
@@ -47,10 +49,14 @@ function Tile({ r, asOf, lang, onSelect, active }: {
   const body = (
     <>
       <div className="tile-top">
-        <span className="tile-name">
-          <span aria-hidden="true">{CROP_ICON[r.crop] ?? '🌾'}</span> {cropName(r.crop)}
-          <small>{marketName(r.market)}</small>
-        </span>
+        {showCrop ? (
+          <span className="tile-name">
+            <span aria-hidden="true">{CROP_ICON[r.crop] ?? '🌾'}</span> {cropName(r.crop)}
+            <small>{marketName(r.market)}</small>
+          </span>
+        ) : (
+          <span className="tile-name tile-name-market">{marketName(r.market)}</span>
+        )}
         <span className="tile-actions">
           <button
             type="button"
@@ -104,6 +110,42 @@ function Tile({ r, asOf, lang, onSelect, active }: {
   )
 }
 
+/** Tiles grouped under one heading per crop, so the crop name is not repeated on every tile. */
+function CropGroups({ rows, order, asOf, lang, side, onPick, isActive, keyPrefix = '' }: {
+  rows: OverviewRow[]
+  order: string[]
+  asOf: string
+  lang: Lang
+  side?: boolean
+  onPick?: (r: OverviewRow) => void
+  isActive?: (r: OverviewRow) => boolean
+  keyPrefix?: string
+}) {
+  const { t, cropName } = useApp()
+  const crops = [...new Set(rows.map((r) => r.crop))].sort((a, b) => order.indexOf(a) - order.indexOf(b))
+  return (
+    <>
+      {crops.map((c) => {
+        const list = rows.filter((r) => r.crop === c)
+        return (
+          <div key={`${keyPrefix}${c}`} className="crop-group">
+            <h3 className="crop-group-title">
+              <span aria-hidden="true">{CROP_ICON[c] ?? '🌾'}</span> {cropName(c)}
+              <span className="crop-group-count">{list.length === 1 ? t('nMarkets1') : t('nMarkets', { n: list.length })}</span>
+            </h3>
+            <div className={side ? 'tiles tiles-side' : 'tiles'}>
+              {list.map((r) => (
+                <Tile key={`${keyPrefix}${r.crop}-${r.market}`} r={r} asOf={asOf} lang={lang} showCrop={false}
+                  onSelect={onPick ? () => onPick(r) : undefined} active={isActive?.(r)} />
+              ))}
+            </div>
+          </div>
+        )
+      })}
+    </>
+  )
+}
+
 export function HomePage() {
   const { t, lang, meta, cropName, selection, setSelection, marketName } = useApp()
   const { favs, isFav, toggle } = useFavs()
@@ -154,23 +196,15 @@ export function HomePage() {
                   {favRows.length > 0 && (
                     <section>
                       <h2 className="sec-title">★ {t('favourites')}</h2>
-                      <div className="tiles tiles-side">
-                        {favRows.map((r) => (
-                          <Tile key={`f-${r.crop}-${r.market}`} r={r} asOf={d.data_as_of} lang={lang} onSelect={() => pick(r)}
-                            active={!extraSel && sel === r} />
-                        ))}
-                      </div>
+                      <CropGroups rows={favRows} order={order} asOf={d.data_as_of} lang={lang} side keyPrefix="f-"
+                        onPick={pick} isActive={(r) => !extraSel && sel === r} />
                     </section>
                   )}
                   <section>
                     <h2 className="sec-title">{t('allPrices')}</h2>
                     {chips}
-                    <div className="tiles tiles-side">
-                      {shown.map((r) => (
-                        <Tile key={`${r.crop}-${r.market}`} r={r} asOf={d.data_as_of} lang={lang} onSelect={() => pick(r)}
-                          active={!extraSel && sel === r} />
-                      ))}
-                    </div>
+                    <CropGroups rows={shown} order={order} asOf={d.data_as_of} lang={lang} side
+                      onPick={pick} isActive={(r) => !extraSel && sel === r} />
                   </section>
                   <ExtraCropsSection asOf={d.data_as_of} onSelect={(id, market) => setExtraSel({ id, market })} />
                 </aside>
@@ -207,11 +241,7 @@ export function HomePage() {
               {favRows.length > 0 ? (
                 <section>
                   <h2 className="sec-title">★ {t('favourites')}</h2>
-                  <div className="tiles">
-                    {favRows.map((r) => (
-                      <Tile key={`f-${r.crop}-${r.market}`} r={r} asOf={d.data_as_of} lang={lang} />
-                    ))}
-                  </div>
+                  <CropGroups rows={favRows} order={order} asOf={d.data_as_of} lang={lang} keyPrefix="f-" />
                 </section>
               ) : (
                 <p className="hint">{t('favHint')}</p>
@@ -220,11 +250,7 @@ export function HomePage() {
               <section>
                 <h2 className="sec-title">{t('allPrices')}</h2>
                 {chips}
-                <div className="tiles">
-                  {shown.map((r) => (
-                    <Tile key={`${r.crop}-${r.market}`} r={r} asOf={d.data_as_of} lang={lang} />
-                  ))}
-                </div>
+                <CropGroups rows={shown} order={order} asOf={d.data_as_of} lang={lang} />
               </section>
               <ExtraCropsSection asOf={d.data_as_of} />
               <p className="guide-note">{t('guideNote')}</p>

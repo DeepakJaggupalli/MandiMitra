@@ -14,7 +14,7 @@ export default defineConfig({
       manifest: {
         name: 'MandiMitra',
         short_name: 'MandiMitra',
-        description: 'Mandi prices, 7-day price range and best market for farmers — Telugu first.',
+        description: 'Your personal market assistant: mandi prices, 7-day price range and best market for farmers — Telugu first.',
         theme_color: '#1b6b3a',
         background_color: '#f5f7f4',
         display: 'standalone',

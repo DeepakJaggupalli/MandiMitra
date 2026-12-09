@@ -3,7 +3,7 @@ import type { Lang } from './api'
 // Every UI label in English and Telugu. Crop / market names come from /api/meta.
 const en = {
   appName: 'MandiMitra',
-  tagline: 'Friend at the market',
+  tagline: 'Your personal market assistant',
   langToggle: 'తెలుగు',
   navPrices: 'Prices',
   homeTitle: "Today's prices",
@@ -332,7 +332,7 @@ export type DictKey = keyof typeof en
 
 const te: Record<DictKey, string> = {
   appName: 'మండిమిత్ర',
-  tagline: 'మార్కెట్‌లో మీ స్నేహితుడు',
+  tagline: 'మీ వ్యక్తిగత మార్కెట్ సహాయకుడు',
   langToggle: 'English',
   navPrices: 'ధరలు',
   homeTitle: 'ఈ రోజు ధరలు',

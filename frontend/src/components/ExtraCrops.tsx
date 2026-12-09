@@ -116,10 +116,7 @@ function ExtraCropTiles({ id, asOf, onSelect }: { id: string; asOf: string; onSe
                   const inner = (
                     <>
                       <div className="tile-top">
-                        <span className="tile-name">
-                          {name}
-                          <small>{marketLabel(m, lang)}</small>
-                        </span>
+                        <span className="tile-name tile-name-market">{marketLabel(m, lang)}</span>
                         <span className="tile-actions">
                           <SpeakButton id={`x-${id}-${m.market}`} te={te} en={en} />
                         </span>
