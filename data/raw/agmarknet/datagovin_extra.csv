@@ -12875,9 +12875,9 @@ Andhra Pradesh,Bapatla,Parchur APMC,Cotton,Cotton (Unginned),Local,2026-12-08,82
 Andhra Pradesh,Guntur,Phirangipuram APMC,Cotton,Cotton (Unginned),Local,2026-12-08,7350.0,8400.0,7750.0,,quintal,AGMARKNET
 Andhra Pradesh,Palnadu,Sattenapalli APMC,Cotton,Bunny,FAQ,2026-12-08,7500.0,8500.0,8000.0,,quintal,AGMARKNET
 Andhra Pradesh,Markapuram,Yerragondapalem APMC,Cotton,170-C2 (Ginned),FAQ,2026-12-08,8800.0,8800.0,8800.0,,quintal,AGMARKNET
-Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,Red,FAQ,2026-12-08,17000.0,27500.0,27000.0,,quintal,AGMARKNET
 Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,Red New,FAQ,2026-12-08,16000.0,25000.0,24000.0,,quintal,AGMARKNET
 Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,Guntur,FAQ,2026-12-08,18000.0,28000.0,27000.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,Red,FAQ,2026-12-08,17000.0,27500.0,27000.0,,quintal,AGMARKNET
 Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,Red Top,FAQ,2026-12-08,18000.0,25000.0,24500.0,,quintal,AGMARKNET
 Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,White,FAQ,2026-12-08,8000.0,16000.0,15500.0,,quintal,AGMARKNET
 Andhra Pradesh,Sri Sathya Sai,Hindupur APMC,Dry Chillies,1st Sort,FAQ,2026-12-08,7000.0,30000.0,22000.0,,quintal,AGMARKNET
@@ -12902,8 +12902,8 @@ Andhra Pradesh,Tirupathi,Srikalahasti APMC,Groundnut,Local,Local,2026-12-08,6600
 Andhra Pradesh,Ananthapuramu,Urvakonda APMC,Groundnut,Local,Local,2026-12-08,7500.0,8300.0,8000.0,,quintal,AGMARKNET
 Andhra Pradesh,Tirupathi,Venkatagiri APMC,Groundnut,Balli/Habbu,FAQ,2026-12-08,6000.0,7400.0,7000.0,,quintal,AGMARKNET
 Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-3,2026-12-08,4000.0,4640.0,4320.0,,quintal,AGMARKNET
-Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-2,2026-12-08,4500.0,4910.0,4705.0,,quintal,AGMARKNET
 Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-1,2026-12-08,4600.0,5380.0,4990.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-2,2026-12-08,4500.0,4910.0,4705.0,,quintal,AGMARKNET
 Andhra Pradesh,Tirupathi,Chandragiri APMC,Gur(Jaggery),Black,Grade Range-2,2026-12-08,2850.0,3150.0,3000.0,,quintal,AGMARKNET
 Andhra Pradesh,Chittor,Chittoor APMC,Gur(Jaggery),NO 2,Local,2026-12-08,3200.0,4000.0,3500.0,,quintal,AGMARKNET
 Andhra Pradesh,Tirupathi,Pakala APMC,Gur(Jaggery),NO 3,Local,2026-12-08,2600.0,2600.0,2600.0,,quintal,AGMARKNET
@@ -13083,10 +13083,289 @@ Andhra Pradesh,Markapuram,Podili APMC,Red gram/Arhar/Tur(whole),Arhar (Whole),FA
 Andhra Pradesh,Ananthapuramu,Tadipatri APMC,Red gram/Arhar/Tur(whole),Local,Grade Range-1,2026-12-08,5800.0,5900.0,5850.0,,quintal,AGMARKNET
 Andhra Pradesh,Chittor,Palamaner APMC,Ridgeguard(Tori),Ridgeguard(Tori),FAQ,2026-12-08,3000.0,4000.0,3500.0,,quintal,AGMARKNET
 Andhra Pradesh,Parvathipuram Manyam,Palakonda APMC,"Sesamum(Sesame,Gingelly,Til)",Black,FAQ,2026-12-08,10300.0,10300.0,10300.0,,quintal,AGMARKNET
-Andhra Pradesh,Sri Sathya Sai,Hindupur APMC,Tamarind Fruit,Non A/c Fine,FAQ,2026-12-08,9000.0,19000.0,14000.0,,quintal,AGMARKNET
 Andhra Pradesh,Sri Sathya Sai,Hindupur APMC,Tamarind Fruit,Non A/c Flower,FAQ,2026-12-08,7000.0,9500.0,8250.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Hindupur APMC,Tamarind Fruit,Non A/c Fine,FAQ,2026-12-08,9000.0,19000.0,14000.0,,quintal,AGMARKNET
 Andhra Pradesh,Sri Sathya Sai,Kadiri APMC,Tamarind Fruit,Other,Local,2026-12-08,9200.0,10000.0,9800.0,,quintal,AGMARKNET
 Andhra Pradesh,Sri Sathya Sai,Tenakallu APMC,Tamarind Fruit,Other,Local,2026-12-08,9200.0,10000.0,9500.0,,quintal,AGMARKNET
 Andhra Pradesh,Alluri Sitharama Raju,Chintapally APMC,Turmeric,Finger,FAQ,2026-12-08,14400.0,14400.0,14400.0,,quintal,AGMARKNET
-Andhra Pradesh,Guntur,Duggirala APMC,Turmeric,Finger,Local,2026-12-08,15100.0,15100.0,15100.0,,quintal,AGMARKNET
 Andhra Pradesh,Guntur,Duggirala APMC,Turmeric,Bulb,Local,2026-12-08,15500.0,15500.0,15500.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Duggirala APMC,Turmeric,Finger,Local,2026-12-08,15100.0,15100.0,15100.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Kurnool APMC,Bajra(Pearl Millet/Cumbu),Local,FAQ,2026-12-09,3203.0,3410.0,3322.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Maddipadu APMC,Bajra(Pearl Millet/Cumbu),Bold,FAQ,2026-12-09,2900.0,2900.0,2900.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Addanki APMC,Bengal Gram(Gram)(Whole),Gulabi,Local,2026-12-09,7100.0,7200.0,7140.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Chilakaluripet APMC,Bengal Gram(Gram)(Whole),Other,Local,2026-12-09,5500.0,7200.0,6400.0,,quintal,AGMARKNET
+Andhra Pradesh,Markapuram,Cumbum APMC,Bengal Gram(Gram)(Whole),Desi (Whole),FAQ,2026-12-09,5950.0,6100.0,6000.0,,quintal,AGMARKNET
+Andhra Pradesh,Markapuram,Giddalur APMC,Bengal Gram(Gram)(Whole),Other,FAQ,2026-12-09,5950.0,6050.0,6000.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Guntakal APMC,Bengal Gram(Gram)(Whole),Gulabi,Local,2026-12-09,7000.0,8000.0,7500.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Jammalamadugu APMC,Bengal Gram(Gram)(Whole),Average (Whole),FAQ,2026-12-09,7500.0,7700.0,7600.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Kondapi APMC,Bengal Gram(Gram)(Whole),Average (Whole),Local,2026-12-09,5100.0,5500.0,5300.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Kurnool APMC,Bengal Gram(Gram)(Whole),Desi (Whole),FAQ,2026-12-09,7297.0,7297.0,7297.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Maddipadu APMC,Bengal Gram(Gram)(Whole),Gulabi,FAQ,2026-12-09,6000.0,6000.0,6000.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Nandikotkur APMC,Bengal Gram(Gram)(Whole),Gulabi,FAQ,2026-12-09,5600.0,5875.0,5700.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Narasaraopet APMC,Bengal Gram(Gram)(Whole),Desi (Whole),FAQ,2026-12-09,6500.0,6500.0,6500.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Parchur APMC,Bengal Gram(Gram)(Whole),Gulabi,Local,2026-12-09,7200.0,7400.0,7300.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Proddatur APMC,Bengal Gram(Gram)(Whole),Jawari/Local,Local,2026-12-09,7000.0,7000.0,7000.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Tadipatri APMC,Bengal Gram(Gram)(Whole),Bengal Gram (Split),Grade Range-1,2026-12-09,5800.0,5900.0,5850.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Urvakonda APMC,Bengal Gram(Gram)(Whole),Other,Local,2026-12-09,7000.0,7700.0,7400.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Divi (HQ-Avanigadda) APMC,Black Gram(Urd Beans)(Whole),Desi,FAQ,2026-12-09,8600.0,8900.0,8700.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Gannavaram APMC,Black Gram(Urd Beans)(Whole),Desi,Local,2026-12-09,8500.0,8500.0,8500.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Kurnool APMC,Black Gram(Urd Beans)(Whole),Black Gram (Whole),FAQ,2026-12-09,7129.0,9369.0,8929.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Movva (HQ-Kuchipudi) APMC,Black Gram(Urd Beans)(Whole),Local,Local,2026-12-09,9000.0,9000.0,9000.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Narasaraopet APMC,Black Gram(Urd Beans)(Whole),Black Gram (Whole),FAQ,2026-12-09,9000.0,9000.0,9000.0,,quintal,AGMARKNET
+Andhra Pradesh,Parvathipuram Manyam,Palakonda APMC,Black Gram(Urd Beans)(Whole),Black Gram (Whole),FAQ,2026-12-09,8000.0,8000.0,8000.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Parchur APMC,Black Gram(Urd Beans)(Whole),Local,Local,2026-12-09,8000.0,8500.0,8250.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Pedana APMC,Black Gram(Urd Beans)(Whole),Local,Local,2026-12-09,9200.0,9300.0,9250.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Penamaluru (HQ-Kankipadu) APMC,Black Gram(Urd Beans)(Whole),Local,Local,2026-12-09,9800.0,9800.0,9800.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Ponnur APMC,Black Gram(Urd Beans)(Whole),Black Gram (Whole),Grade Range-1,2026-12-09,8700.0,8900.0,8800.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Palamaner APMC,Brinjal,Brinjal,FAQ,2026-12-09,2000.0,2500.0,2300.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Palamaner APMC,Cabbage,Cabbage,FAQ,2026-12-09,600.0,1000.0,800.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Chodavaram APMC,Cashewnuts,Local(Raw),Local,2026-12-09,8000.0,12000.0,10000.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Madugula APMC,Cashewnuts,Local,Local,2026-12-09,8000.0,12000.0,10000.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Palasa APMC,Cashewnuts,320 Counts,Local,2026-12-09,14000.0,14000.0,14000.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Payakaraopeta APMC,Cashewnuts,Local(Raw),FAQ,2026-12-09,12000.0,12000.0,12000.0,,quintal,AGMARKNET
+Andhra Pradesh,Kakinada,Tuni APMC,Cashewnuts,Local(Raw),FAQ,2026-12-09,13000.0,13000.0,13000.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Adoni APMC,Castor Seed,Castor seed,Grade Range-1,2026-12-09,7080.0,7459.0,7439.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Kurnool APMC,Castor Seed,Other,FAQ,2026-12-09,7131.0,7400.0,7309.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Yemmiganur APMC,Castor Seed,Castor seed,Local,2026-12-09,6861.0,7412.0,7137.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Palamaner APMC,Cauliflower,Cauliflower,FAQ,2026-12-09,700.0,1200.0,900.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Gurazala APMC,Chili Red,Red,Local,2026-12-09,18000.0,22000.0,20500.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Gurazala APMC,Chili Red,Red,Grade Range-1,2026-12-09,19000.0,28000.0,22500.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Parchur APMC,Chili Red,Dry,Local,2026-12-09,18000.0,20000.0,19000.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Palamaner APMC,Cluster beans,Cluster Beans,FAQ,2026-12-09,2200.0,3000.0,2600.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Adoni APMC,Cotton,Bramha,Grade Range-1,2026-12-09,5519.0,9679.0,7239.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Chilakaluripet APMC,Cotton,Cotton (Unginned),Local,2026-12-09,7800.0,9200.0,8400.0,,quintal,AGMARKNET
+Andhra Pradesh,Markapuram,Cumbum APMC,Cotton,Other,FAQ,2026-12-09,8000.0,8200.0,8100.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Darsi APMC,Cotton,Desi,Grade Range-3,2026-12-09,8100.0,8200.0,8200.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Durgi APMC,Cotton,Local,FAQ,2026-12-09,7800.0,8270.0,8000.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Gooti APMC,Cotton,Bramha,Grade Range-1,2026-12-09,4541.0,9593.0,9189.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Kodumur APMC,Cotton,Bunny,FAQ,2026-12-09,7900.0,9050.0,8950.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Krosuru APMC,Cotton,Bramha,FAQ,2026-12-09,7500.0,8500.0,8000.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Macharla APMC,Cotton,Bunny,Grade Range-1,2026-12-09,8500.0,8500.0,8500.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Mantralayam APMC,Cotton,Bramha,FAQ,2026-12-09,4500.0,9450.0,9200.0,,quintal,AGMARKNET
+Andhra Pradesh,Markapuram,Markapur APMC,Cotton,Desi,FAQ,2026-12-09,8200.0,8200.0,8200.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Mylavaram APMC,Cotton,Bunny,Non-FAQ,2026-12-09,8200.0,8200.0,8200.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Narasaraopet APMC,Cotton,Bunny,FAQ,2026-12-09,9000.0,9000.0,9000.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Parchur APMC,Cotton,Other,Local,2026-12-09,8000.0,8500.0,8250.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Sattenapalli APMC,Cotton,Bunny,FAQ,2026-12-09,7500.0,8500.0,8000.0,,quintal,AGMARKNET
+Andhra Pradesh,Markapuram,Yerragondapalem APMC,Cotton,170-C2 (Ginned),FAQ,2026-12-09,8800.0,8800.0,8800.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,White,Grade Range-3,2026-12-09,8000.0,16000.0,15500.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,Guntur,FAQ,2026-12-09,18000.0,28000.0,27000.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,Red Top,FAQ,2026-12-09,18000.0,25000.0,24500.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,Red,FAQ,2026-12-09,17000.0,27500.0,27000.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Guntur APMC,Dry Chillies,Red New,FAQ,2026-12-09,16000.0,25000.0,24000.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Hindupur APMC,Dry Chillies,1st Sort,FAQ,2026-12-09,7000.0,30000.0,22000.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Kurnool APMC,Dry Chillies,Local,FAQ,2026-12-09,8069.0,28099.0,19239.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Nandigama APMC,Dry Chillies,Dry Chillies,Grade Range-1,2026-12-09,21500.0,21500.0,21500.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Tiruvuru APMC,Dry Chillies,Dry Chillies,Local,2026-12-09,20800.0,20800.0,20800.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Palamaner APMC,Green Chilli,Green Chilly,FAQ,2026-12-09,3000.0,4000.0,3500.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Narasaraopet APMC,Green Gram(Moong)(Whole),Local (Whole),FAQ,2026-12-09,8500.0,8500.0,8500.0,,quintal,AGMARKNET
+Andhra Pradesh,Parvathipuram Manyam,Palakonda APMC,Green Gram(Moong)(Whole),Green (Whole),FAQ,2026-12-09,8200.0,8200.0,8200.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Adoni APMC,Groundnut,Local,Grade Range-1,2026-12-09,3269.0,9099.0,8619.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Dharmavaram APMC,Groundnut,Local,FAQ,2026-12-09,7100.0,7300.0,7200.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Gooti APMC,Groundnut,Local,Grade Range-1,2026-12-09,5177.0,7993.0,7344.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Guntakal APMC,Groundnut,Local,Local,2026-12-09,8000.0,9000.0,8500.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Kadapa,Groundnut,Big (With Shell),FAQ,2026-12-09,6199.0,6899.0,6899.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Kalyandurg APMC,Groundnut,Local,Grade Range-1,2026-12-09,8000.0,8500.0,8300.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Kamalapuram APMC,Groundnut,Local,Local,2026-12-09,8150.0,8150.0,8150.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Kurnool APMC,Groundnut,Local,FAQ,2026-12-09,5997.0,9540.0,9229.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Madakasira APMC,Groundnut,Local,FAQ,2026-12-09,7530.0,7530.0,7530.0,,quintal,AGMARKNET
+Andhra Pradesh,Alluri Sitharama Raju,Paderu APMC,Groundnut,Local,Grade Range-2,2026-12-09,7300.0,7300.0,7300.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Penukonda APMC,Groundnut,Local,FAQ,2026-12-09,7600.0,7800.0,7700.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Proddatur APMC,Groundnut,Local,Local,2026-12-09,7500.0,7500.0,7500.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Puttaparthi APMC,Groundnut,F.A.Q,FAQ,2026-12-09,6400.0,6800.0,6600.0,,quintal,AGMARKNET
+Andhra Pradesh,Annamayya,Rayachoti APMC,Groundnut,Local,Grade Range-1,2026-12-09,8000.0,8200.0,8100.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Singanamala APMC,Groundnut,Local,Grade Range-1,2026-12-09,8000.0,9500.0,9000.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Srikalahasti APMC,Groundnut,Local,Local,2026-12-09,6600.0,6900.0,6750.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Urvakonda APMC,Groundnut,Local,Local,2026-12-09,7500.0,8800.0,8400.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Venkatagiri APMC,Groundnut,Balli/Habbu,FAQ,2026-12-09,6000.0,7400.0,7000.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Yemmiganur APMC,Groundnut,Local,Local,2026-12-09,4520.0,9089.0,6804.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-3,2026-12-09,4210.0,4650.0,4430.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-2,2026-12-09,4700.0,4900.0,4800.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-1,2026-12-09,4760.0,5330.0,5045.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Chandragiri APMC,Gur(Jaggery),Black,Grade Range-3,2026-12-09,2850.0,3150.0,3000.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Chittoor APMC,Gur(Jaggery),NO 2,Local,2026-12-09,3200.0,3500.0,3500.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Pakala APMC,Gur(Jaggery),NO 3,Local,2026-12-09,2600.0,2600.0,2600.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Penumuru APMC,Gur(Jaggery),NO 3,Grade Range-3,2026-12-09,1750.0,2500.0,2000.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,S.R.Puram APMC,Gur(Jaggery),NO 3,Local,2026-12-09,1900.0,2100.0,2000.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Alur APMC,Jowar(Sorghum),Hybrid,FAQ,2026-12-09,3740.0,4040.0,3940.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Banaganapalli APMC,Jowar(Sorghum),Jowar ( White),FAQ,2026-12-09,3700.0,4100.0,3900.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Jammalamadugu APMC,Jowar(Sorghum),Local,FAQ,2026-12-09,2600.0,2800.0,2700.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Koilkunta APMC,Jowar(Sorghum),Jowar ( White),FAQ,2026-12-09,3500.0,3900.0,3700.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Chintalapudi APMC,Lemon,Lemon,FAQ,2026-12-09,2000.0,3000.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Denduluru APMC,Lemon,Other,Local,2026-12-09,3000.0,7000.0,4800.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Eluru APMC,Lemon,Lemon,Local,2026-12-09,2000.0,4000.0,2300.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Tenali APMC,Lime,Other,Local,2026-12-09,1500.0,3000.0,2200.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Addanki APMC,Maize,Local,FAQ,2026-12-09,2550.0,2600.0,2570.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Allagadda APMC,Maize,Local,FAQ,2026-12-09,2050.0,2250.0,2150.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Banaganapalli APMC,Maize,Local,FAQ,2026-12-09,2200.0,2400.0,2300.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Bapatla APMC,Maize,Local,Local,2026-12-09,2200.0,2400.0,2300.0,,quintal,AGMARKNET
+Andhra Pradesh,Vijayanagaram,Bobbili APMC,Maize,Local,FAQ,2026-12-09,2500.0,2500.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Vijayanagaram,Chipurupalli APMC,Maize,Local,FAQ,2026-12-09,2410.0,2410.0,2410.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Durgi APMC,Maize,Hybrid/Local,FAQ,2026-12-09,2000.0,2450.0,2200.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Etcherla APMC,Maize,Deshi White,Local,2026-12-09,2410.0,2410.0,2410.0,,quintal,AGMARKNET
+Andhra Pradesh,Vijayanagaram,Gajapathinagaram APMC,Maize,Local,Local,2026-12-09,2800.0,2800.0,2800.0,,quintal,AGMARKNET
+Andhra Pradesh,East Godavari,Gopalapuram APMC,Maize,Local,Local,2026-12-09,2410.0,2410.0,2410.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Gorantla APMC,Maize,Hybrid/Local,FAQ,2026-12-09,2100.0,2400.0,2300.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Hiramandalam APMC,Maize,Medium,Local,2026-12-09,2370.0,2370.0,2370.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Jaggayyapeta APMC,Maize,Local,Grade Range-1,2026-12-09,2410.0,2410.0,2410.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Kanchekacherla APMC,Maize,Hybrid,FAQ,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Kurnool APMC,Maize,Local,FAQ,2026-12-09,2669.0,3050.0,2919.0,,quintal,AGMARKNET
+Andhra Pradesh,Parvathipuram Manyam,Kurupam APMC,Maize,Local,Local,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Mangalagiri APMC,Maize,Fine,FAQ,2026-12-09,2480.0,2480.0,2480.0,,quintal,AGMARKNET
+Andhra Pradesh,Vijayanagaram,Merakamudidam APMC,Maize,Local,Local,2026-12-09,1800.0,2000.0,1950.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Mylavaram APMC,Maize,Hybrid,Non-FAQ,2026-12-09,2500.0,2500.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Nandigama APMC,Maize,Hybrid,Grade Range-1,2026-12-09,2395.0,2395.0,2395.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Nandikotkur APMC,Maize,Hybrid,FAQ,2026-12-09,2200.0,2410.0,2300.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Nandyal APMC,Maize,Other,Local,2026-12-09,2445.0,2445.0,2445.0,,quintal,AGMARKNET
+Andhra Pradesh,East Godavari,Nidadavolu APMC,Maize,Local,Local,2026-12-09,2410.0,2410.0,2410.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Nuzvid APMC,Maize,Local,FAQ,2026-12-09,2500.0,2500.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Parvathipuram Manyam,Palakonda APMC,Maize,Medium,FAQ,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Panyam APMC,Maize,Hybrid/Local,FAQ,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Parchur APMC,Maize,Local,Local,2026-12-09,2500.0,2700.0,2600.0,,quintal,AGMARKNET
+Andhra Pradesh,Parvathipuram Manyam,Parvathipuram APMC,Maize,Local,Local,2026-12-09,2410.0,2410.0,2410.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Penamaluru (HQ-Kankipadu) APMC,Maize,Hybrid/Local,Local,2026-12-09,2800.0,2800.0,2800.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Penukonda APMC,Maize,Hybrid/Local,FAQ,2026-12-09,2900.0,3000.0,2950.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Polavaram APMC,Maize,Local,Local,2026-12-09,2415.0,2415.0,2415.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Ponduru APMC,Maize,Local,FAQ,2026-12-09,2500.0,2500.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Vijayanagaram,Pusapatirega APMC,Maize,Local,FAQ,2026-12-09,2410.0,2500.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Puttaparthi APMC,Maize,Local,FAQ,2026-12-09,2400.0,2500.0,2450.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,RAYADURG APMC,Maize,Local,Grade Range-1,2026-12-09,2400.0,2700.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Vijayanagaram,Rajam APMC,Maize,Local,FAQ,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,East Godavari,Rajanagaram APMC,Maize,Fine,Local,2026-12-09,2415.0,2415.0,2415.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Rompicherla APMC,Maize,Hybrid/Local,FAQ,2026-12-09,2400.0,2500.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Parvathipuram Manyam,Saluru APMC,Maize,Hybrid/Local,FAQ,2026-12-09,2800.0,2800.0,2800.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Santhamaguluru APMC,Maize,Hybrid,FAQ,2026-12-09,2500.0,2580.0,2550.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Simhadhripuram APMC,Maize,Hybrid/Local,FAQ,2026-12-09,2350.0,2650.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Tiruvuru APMC,Maize,Hybrid,Local,2026-12-09,2700.0,2700.0,2700.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Vemuru APMC,Maize,Hybrid/Local,Local,2026-12-09,2200.0,2700.0,2600.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Bangarupalyam APMC,Mango,Other,Grade B,2026-12-09,1000.0,1200.0,1100.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Puttur APMC,Mango,Other,Grade B,2026-12-09,1100.0,1200.0,1150.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Anantapur APMC,Mousambi(Sweet Lime),Mousambi,Grade B,2026-12-09,1000.0,2400.0,1600.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Pulivendala APMC,Mousambi(Sweet Lime),Other,Grade B,2026-12-09,800.0,1900.0,1200.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Achanta APMC,Paddy(Common),NO. 2716,Local,2026-12-09,2369.0,2410.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Addanki APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2600.0,2660.0,2630.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Akiveedu APMC,Paddy(Common),Paddy,Local,2026-12-09,2300.0,2500.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Dr.B.R.A.Konaseema,Alamuru APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2441.0,2461.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Amadalavalasa APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2369.0,2369.0,2369.0,,quintal,AGMARKNET
+Andhra Pradesh,East Godavari,Anaparthy APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2441.0,2740.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Atmakur (Nandyal District) APMC,Paddy(Common),Sona Masuri (OLD),FAQ,2026-12-09,2370.0,2430.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,SPSR Nellore,Atmakur (SPSR Nellore District) APMC,Paddy(Common),Nellore Sanna,FAQ,2026-12-09,2380.0,2500.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Attili APMC,Paddy(Common),Paddy,Local,2026-12-09,2369.0,2389.0,2369.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,B.N.Kandriga APMC,Paddy(Common),Paddy,Local,2026-12-09,2000.0,2000.0,2000.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Badvel APMC,Paddy(Common),Molagolukulu (New),Local,2026-12-09,2430.0,2490.0,2460.0,,quintal,AGMARKNET
+Andhra Pradesh,Nandyal,Banaganapalli APMC,Paddy(Common),Sona Masuri (OLD),FAQ,2026-12-09,2300.0,2500.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Bapatla APMC,Paddy(Common),B. T.,Local,2026-12-09,2200.0,2600.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Bhimadole APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2398.0,2398.0,2398.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Bhimavaram APMC,Paddy(Common),Paddy,Grade Range-1,2026-12-09,2360.0,2360.0,2360.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Chodavaram APMC,Paddy(Common),Paddy,Local,2026-12-09,2300.0,2500.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Durgi APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2000.0,2450.0,2200.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Gannavaram APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,SPSR Nellore,Gudur APMC,Paddy(Common),Other,Local,2026-12-09,2450.0,2535.0,2488.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Hiramandalam APMC,Paddy(Common),Paddy,Local,2026-12-09,2450.0,2450.0,2450.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Ichapuram APMC,Paddy(Common),Sannalu,Local,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Ipur APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2500.0,2750.0,2650.0,,quintal,AGMARKNET
+Andhra Pradesh,Kakinada,Jaggampet APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2420.0,2460.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Kaikaluru APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Kakinada,Kakinada (Urban) APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2441.0,2600.0,2550.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Kalidindi APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2460.0,2460.0,2460.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Kamalapuram APMC,Paddy(Common),Sannalu,Local,2026-12-09,2850.0,2850.0,2850.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Kanchili APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,SPSR Nellore,Kavali APMC,Paddy(Common),Other,Local,2026-12-09,2350.0,2550.0,2450.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Kothabommali APMC,Paddy(Common),Paddy,Local,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Vijayanagaram,Kothavalasa APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,SPSR Nellore,Kovur APMC,Paddy(Common),Paddy,Local,2026-12-09,2369.0,2450.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,East Godavari,Kovvur APMC,Paddy(Common),MTU-1001,Grade Range-2,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Kuchinapudi APMC,Paddy(Common),Paddy,Local,2026-12-09,2800.0,2900.0,2850.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Machilipatnam APMC,Paddy(Common),Paddy,Local,2026-12-09,3274.665848,3421.332478,3375.999156,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Madugula APMC,Paddy(Common),Paddy,Local,2026-12-09,2300.0,2500.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Dr.B.R.A.Konaseema,Mummidivaram APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2441.0,2461.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Mydukur APMC,Paddy(Common),Sona Masuri (OLD),Local,2026-12-09,2300.0,2500.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Mylavaram APMC,Paddy(Common),Other,FAQ,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Naidupet APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2050.0,2150.0,2100.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Narasannapet APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Narasaraopet APMC,Paddy(Common),Paddy,FAQ,2026-12-09,3500.0,3500.0,3500.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Narsapuram APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2445.0,2445.0,2445.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Narsipatnam APMC,Paddy(Common),Paddy,Local,2026-12-09,2390.0,2450.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Palakole APMC,Paddy(Common),Paddy,Local,2026-12-09,2450.0,2450.0,2450.0,,quintal,AGMARKNET
+Andhra Pradesh,Parvathipuram Manyam,Palakonda APMC,Paddy(Common),MTU-1001,FAQ,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Pamarru APMC,Paddy(Common),Paddy,Local,2026-12-09,2441.0,2481.0,2471.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Parchur APMC,Paddy(Common),Other,Local,2026-12-09,2700.0,2900.0,2800.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Pathapatnam APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2441.0,2550.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Pedana APMC,Paddy(Common),NO. 2716,Local,2026-12-09,2441.0,2500.0,2450.0,,quintal,AGMARKNET
+Andhra Pradesh,Kakinada,Peddapuram APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2441.0,2450.0,2445.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Penamaluru (HQ-Kankipadu) APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Visakhapatnam,Pendurthi APMC,Paddy(Common),Paddy,Local,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Penugonda APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2369.0,2380.0,2370.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Pidugurala APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2600.0,2600.0,2600.0,,quintal,AGMARKNET
+Andhra Pradesh,Kakinada,Pithapuram APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2440.0,2460.0,2450.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Polavaram APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2445.0,2445.0,2445.0,,quintal,AGMARKNET
+Andhra Pradesh,Kakinada,Prattipadu APMC,Paddy(Common),MTU-1001,FAQ,2026-12-09,2441.0,2470.0,2461.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Proddatur APMC,Paddy(Common),Paddy,Local,2026-12-09,2500.0,2500.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,East Godavari,Rajahmundry APMC,Paddy(Common),Paddy,Local,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Dr.B.R.A.Konaseema,Ramachandrapuram APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2441.0,2450.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Repalli APMC,Paddy(Common),B. T.,Local,2026-12-09,3100.0,3300.0,3200.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Rompicherla APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2400.0,2500.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Kakinada,Samalkot APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2339.0,2445.0,2440.0,,quintal,AGMARKNET
+Andhra Pradesh,Kakinada,Sampara (Kakinada Rural) APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2420.0,2461.0,2440.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Sattenapalli APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2350.0,2450.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Srikakulam APMC,Paddy(Common),MTU-1001,FAQ,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Tadepalligudem APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2450.0,2450.0,2450.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Tanuku APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2445.0,2445.0,2445.0,,quintal,AGMARKNET
+Andhra Pradesh,SPSR Nellore,Udayagiri APMC,Paddy(Common),Paddy,Local,2026-12-09,2444.0,2464.0,2454.0,,quintal,AGMARKNET
+Andhra Pradesh,West Godavari,Undi APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2369.0,2369.0,2369.0,,quintal,AGMARKNET
+Andhra Pradesh,Eluru,Ungatur APMC,Paddy(Common),MTU-1001,Local,2026-12-09,2445.0,2445.0,2445.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Vinukonda APMC,Paddy(Common),Paddy,FAQ,2026-12-09,2400.0,2600.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Anakapally,Yellamanchili APMC,Paddy(Common),Paddy,Local,2026-12-09,2441.0,2450.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Dr.B.R.A.Konaseema,Amalapuram APMC,Paddy(Fine/Superfine/Grade A),1001,FAQ,2026-12-09,2441.0,2468.0,2461.0,,quintal,AGMARKNET
+Andhra Pradesh,Bapatla,Chirala APMC,Paddy(Fine/Superfine/Grade A),B P T,Local,2026-12-09,3100.0,3300.0,3200.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Darsi APMC,Paddy(Fine/Superfine/Grade A),B P T,Local,2026-12-09,3000.0,3100.0,3100.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Divi (HQ-Avanigadda) APMC,Paddy(Fine/Superfine/Grade A),B P T,FAQ,2026-12-09,3700.0,3900.0,3800.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Etcherla APMC,Paddy(Fine/Superfine/Grade A),1121,FAQ,2026-12-09,2461.0,2461.0,2461.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Ghantsala (HQ-Kodali) APMC,Paddy(Fine/Superfine/Grade A),1001,Local,2026-12-09,2300.0,2530.0,2450.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Jalumuru APMC,Paddy(Fine/Superfine/Grade A),1121,FAQ,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Kakinada,Karapa APMC,Paddy(Fine/Superfine/Grade A),1001,FAQ,2026-12-09,2335.0,2461.0,2445.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Krosuru APMC,Paddy(Fine/Superfine/Grade A),B P T,FAQ,2026-12-09,2400.0,3200.0,2800.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Macharla APMC,Paddy(Fine/Superfine/Grade A),B P T,Grade Range-1,2026-12-09,3000.0,3000.0,3000.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Maddipadu APMC,Paddy(Fine/Superfine/Grade A),B P T,FAQ,2026-12-09,2800.0,2800.0,2800.0,,quintal,AGMARKNET
+Andhra Pradesh,Krishna,Malleswaram (HQ-Bantumili) APMC,Paddy(Fine/Superfine/Grade A),B P T,Local,2026-12-09,2450.0,2475.0,2465.0,,quintal,AGMARKNET
+Andhra Pradesh,East Godavari,Mandapeta APMC,Paddy(Fine/Superfine/Grade A),1001,FAQ,2026-12-09,2461.0,2700.0,2500.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Mangalagiri APMC,Paddy(Fine/Superfine/Grade A),B P T,FAQ,2026-12-09,2780.0,2780.0,2780.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Nandigama APMC,Paddy(Fine/Superfine/Grade A),B P T,Grade Range-1,2026-12-09,2390.0,2390.0,2390.0,,quintal,AGMARKNET
+Andhra Pradesh,SPSR Nellore,Nellore APMC,Paddy(Fine/Superfine/Grade A),B P T,FAQ,2026-12-09,2465.0,2488.0,2478.0,,quintal,AGMARKNET
+Andhra Pradesh,East Godavari,Nidadavolu APMC,Paddy(Fine/Superfine/Grade A),Common,Local,2026-12-09,2441.0,2441.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Ongole APMC,Paddy(Fine/Superfine/Grade A),B P T,FAQ,2026-12-09,2700.0,2700.0,2700.0,,quintal,AGMARKNET
+Andhra Pradesh,Srikakulam,Palasa APMC,Paddy(Fine/Superfine/Grade A),Common,FAQ,2026-12-09,2369.0,2369.0,2369.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,RAYADURG APMC,Paddy(Fine/Superfine/Grade A),Sona,Grade Range-1,2026-12-09,3200.0,3600.0,3400.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Rajupalem APMC,Paddy(Fine/Superfine/Grade A),Common,Non-FAQ,2026-12-09,2300.0,2300.0,2300.0,,quintal,AGMARKNET
+Andhra Pradesh,Polavaram,Rampachodvaram APMC,Paddy(Fine/Superfine/Grade A),1001,Grade Range-2,2026-12-09,2421.0,2461.0,2441.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Rompicherla APMC,Paddy(Fine/Superfine/Grade A),B P T,Local,2026-12-09,1950.0,1950.0,1950.0,,quintal,AGMARKNET
+Andhra Pradesh,Prakasam,Santhamaguluru APMC,Paddy(Fine/Superfine/Grade A),B P T,FAQ,2026-12-09,2800.0,2880.0,2850.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Srikalahasti APMC,Paddy(Fine/Superfine/Grade A),Paddy Medium,Local,2026-12-09,2400.0,2700.0,2550.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Sullurpet APMC,Paddy(Fine/Superfine/Grade A),MTU-1010,Local,2026-12-09,2420.0,2460.0,2440.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Tiruvuru APMC,Paddy(Fine/Superfine/Grade A),B P T,Local,2026-12-09,2400.0,2400.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Vakadu APMC,Paddy(Fine/Superfine/Grade A),B P T,Local,2026-12-09,2389.0,2420.0,2400.0,,quintal,AGMARKNET
+Andhra Pradesh,Tirupathi,Venkatagiri APMC,Paddy(Fine/Superfine/Grade A),MTU-1010,FAQ,2026-12-09,2400.0,2500.0,2450.0,,quintal,AGMARKNET
+Andhra Pradesh,NTR,Vijayawada APMC,Paddy(Fine/Superfine/Grade A),1001,Local,2026-12-09,2461.0,2461.0,2461.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Rajampet APMC,Papaya,Papaya,Grade B,2026-12-09,1400.0,1600.0,1500.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Siddavatam APMC,Papaya,Papaya,Grade B,2026-12-09,1300.0,1500.0,1400.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Palamaner APMC,Potato,Potato,FAQ,2026-12-09,2000.0,2500.0,2300.0,,quintal,AGMARKNET
+Andhra Pradesh,Visakhapatnam,Bhimunipatnam APMC,Ragi(Finger Millet),Local,Local,2026-12-09,6000.0,6000.0,6000.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Madakasira APMC,Ragi(Finger Millet),Local,FAQ,2026-12-09,5230.0,5230.0,5230.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Dharmavaram APMC,Red gram/Arhar/Tur(whole),Local,FAQ,2026-12-09,8100.0,8300.0,8200.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Gooti APMC,Red gram/Arhar/Tur(whole),Local,Grade Range-1,2026-12-09,4990.0,8997.0,6888.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Guntakal APMC,Red gram/Arhar/Tur(whole),Local,Local,2026-12-09,8000.0,9000.0,8500.0,,quintal,AGMARKNET
+Andhra Pradesh,Markapuram,Kanigiri APMC,Red gram/Arhar/Tur(whole),(Whole),Local,2026-12-09,8609.0,8800.0,8700.0,,quintal,AGMARKNET
+Andhra Pradesh,Kurnool,Kurnool APMC,Red gram/Arhar/Tur(whole),Local,FAQ,2026-12-09,8459.0,9480.0,9380.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Macharla APMC,Red gram/Arhar/Tur(whole),Local,Grade Range-1,2026-12-09,8400.0,8400.0,8400.0,,quintal,AGMARKNET
+Andhra Pradesh,Palnadu,Narasaraopet APMC,Red gram/Arhar/Tur(whole),Local,FAQ,2026-12-09,9000.0,9000.0,9000.0,,quintal,AGMARKNET
+Andhra Pradesh,Markapuram,Podili APMC,Red gram/Arhar/Tur(whole),Arhar (Whole),FAQ,2026-12-09,9000.0,9200.0,9100.0,,quintal,AGMARKNET
+Andhra Pradesh,Ananthapuramu,Tadipatri APMC,Red gram/Arhar/Tur(whole),Local,Grade Range-1,2026-12-09,5800.0,5950.0,5850.0,,quintal,AGMARKNET
+Andhra Pradesh,Chittor,Palamaner APMC,Ridgeguard(Tori),Ridgeguard(Tori),FAQ,2026-12-09,3000.0,3500.0,3300.0,,quintal,AGMARKNET
+Andhra Pradesh,Parvathipuram Manyam,Palakonda APMC,"Sesamum(Sesame,Gingelly,Til)",Black,FAQ,2026-12-09,10300.0,10300.0,10300.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Hindupur APMC,Tamarind Fruit,Non A/c Fine,FAQ,2026-12-09,9000.0,19000.0,14000.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Hindupur APMC,Tamarind Fruit,Non A/c Flower,FAQ,2026-12-09,7000.0,9500.0,8250.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Kadiri APMC,Tamarind Fruit,Other,Local,2026-12-09,8200.0,10000.0,8800.0,,quintal,AGMARKNET
+Andhra Pradesh,Sri Sathya Sai,Tenakallu APMC,Tamarind Fruit,Other,Local,2026-12-09,8200.0,10000.0,8800.0,,quintal,AGMARKNET
+Andhra Pradesh,Guntur,Duggirala APMC,Turmeric,Bulb,Local,2026-12-09,15400.0,15400.0,15400.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Kadapa,Turmeric,Bulb,FAQ,2026-12-09,5025.0,17163.0,17163.0,,quintal,AGMARKNET
+Andhra Pradesh,YSR Kadapa,Kadapa,Turmeric,Finger,FAQ,2026-12-09,5089.0,17166.0,17166.0,,quintal,AGMARKNET
