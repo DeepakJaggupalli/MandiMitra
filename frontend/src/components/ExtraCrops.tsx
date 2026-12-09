@@ -115,14 +115,14 @@ function ExtraCropTiles({ id, asOf, onSelect }: { id: string; asOf: string; onSe
                   const en = `${c.en} at ${m.market}: ${old ? 'on ' + fmtDate(m.date, 'en', false) : 'today'} ${m.modal} rupees per quintal. No forecast for this crop.`
                   const inner = (
                     <>
-                      <div className="tile-top">
-                        <span className="tile-name tile-name-market">{marketLabel(m, lang)}</span>
+                      <span className="tile-name tile-name-market">{marketLabel(m, lang)}</span>
+                      <div className="tile-price-row">
+                        <div className="tile-price">
+                          {rupees(m.modal)} <small>{t('perQuintal')}</small>
+                        </div>
                         <span className="tile-actions">
                           <SpeakButton id={`x-${id}-${m.market}`} te={te} en={en} />
                         </span>
-                      </div>
-                      <div className="tile-price">
-                        {rupees(m.modal)} <small>{t('perQuintal')}</small>
                       </div>
                       <div className="tile-date">{old ? t('priceOn', { date: fmtDate(m.date, lang, false) }) : t('todayPrice')}</div>
                     </>

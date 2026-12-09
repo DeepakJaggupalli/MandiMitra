@@ -46,17 +46,7 @@ function Tile({ r, asOf, lang, onSelect, active, showCrop = true }: {
   const say = spokenSummary(c?.te ?? r.crop, c?.en ?? r.crop, m?.te ?? r.market, m?.en ?? r.market, r.modal, r.direction, r.point_mean,
     old ? fmtDate(r.date, 'te', false) : null, old ? fmtDate(r.date, 'en', false) : null)
   const fav = isFav(key)
-  const body = (
-    <>
-      <div className="tile-top">
-        {showCrop ? (
-          <span className="tile-name">
-            <span aria-hidden="true">{CROP_ICON[r.crop] ?? '🌾'}</span> {cropName(r.crop)}
-            <small>{marketName(r.market)}</small>
-          </span>
-        ) : (
-          <span className="tile-name tile-name-market">{marketName(r.market)}</span>
-        )}
+  const actions = (
         <span className="tile-actions">
           <button
             type="button"
@@ -74,10 +64,35 @@ function Tile({ r, asOf, lang, onSelect, active, showCrop = true }: {
           </button>
           <SpeakButton id={`tile-${key}`} te={say.te} en={say.en} />
         </span>
-      </div>
-      <div className="tile-price">
-        {rupees(r.modal)} <small>{t('perQuintal')}</small>
-      </div>
+  )
+  const price = (
+    <div className="tile-price">
+      {rupees(r.modal)} <small>{t('perQuintal')}</small>
+    </div>
+  )
+  const body = (
+    <>
+      {showCrop ? (
+        <>
+          <div className="tile-top">
+            <span className="tile-name">
+              <span aria-hidden="true">{CROP_ICON[r.crop] ?? '🌾'}</span> {cropName(r.crop)}
+              <small>{marketName(r.market)}</small>
+            </span>
+            {actions}
+          </div>
+          {price}
+        </>
+      ) : (
+        // inside a crop group: the market name gets the full width, the buttons sit on the price line
+        <>
+          <span className="tile-name tile-name-market">{marketName(r.market)}</span>
+          <div className="tile-price-row">
+            {price}
+            {actions}
+          </div>
+        </>
+      )}
       {old && (
         <div className="tile-date">
           {t('priceOn', { date: fmtDate(r.date, lang, false) })}{' '}
