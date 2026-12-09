@@ -1034,6 +1034,7 @@ details summary {
 .tile-name-market { display: block; font-size: 0.95rem; overflow-wrap: break-word; }
 .tile-price-row { display: flex; justify-content: space-between; align-items: center; gap: 2px; }
 .tile-price-row .tile-price { min-width: 0; }
+.tile-price-row .tile-price small { display: block; }
 .tile-price-row .tile-actions { margin-right: -6px; }
 .crop-group + .crop-group { margin-top: 6px; }
 .crop-group-title { display: flex; align-items: baseline; gap: 6px; font-size: 1rem; font-weight: 700; color: var(--green-dark);
