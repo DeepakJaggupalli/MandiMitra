@@ -1817,6 +1817,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,ambajipeta,0.00,29.60
 2026-12-22,ambajipeta,0.00,29.60
 2026-12-23,ambajipeta,0.00,29.10
+2026-12-24,ambajipeta,0.00,28.80
 2023-01-01,anantapur,0.00,31.20
 2023-01-02,anantapur,0.00,31.10
 2023-01-03,anantapur,0.00,30.40
@@ -5061,6 +5062,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,bkothakota,0.00,27.70
 2026-12-22,bkothakota,0.00,28.70
 2026-12-23,bkothakota,0.00,27.00
+2026-12-24,bkothakota,0.00,27.70
 2022-01-01,guramkonda,2.60,25.20
 2022-01-02,guramkonda,0.00,26.60
 2022-01-03,guramkonda,0.00,26.50
@@ -10096,6 +10098,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,kalikiri,0.00,28.40
 2026-12-22,kalikiri,0.00,28.00
 2026-12-23,kalikiri,0.00,27.30
+2026-12-24,kalikiri,0.00,27.50
 2022-01-01,kuppam,3.00,25.60
 2022-01-02,kuppam,0.00,25.40
 2022-01-03,kuppam,0.00,26.10
@@ -11914,6 +11917,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,kuppam,0.00,26.60
 2026-12-22,kuppam,0.00,27.10
 2026-12-23,kuppam,0.00,25.50
+2026-12-24,kuppam,0.00,26.50
 2022-01-01,kurnool,0.00,31.20
 2022-01-02,kurnool,0.10,30.10
 2022-01-03,kurnool,0.00,29.70
@@ -13732,6 +13736,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,kurnool,0.00,31.50
 2026-12-22,kurnool,0.00,32.20
 2026-12-23,kurnool,0.00,31.20
+2026-12-24,kurnool,0.00,30.30
 2022-01-01,madanapalle,3.60,24.70
 2022-01-02,madanapalle,0.20,26.00
 2022-01-03,madanapalle,0.00,25.30
@@ -15550,6 +15555,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,madanapalle,0.00,26.60
 2026-12-22,madanapalle,0.00,27.20
 2026-12-23,madanapalle,0.00,26.00
+2026-12-24,madanapalle,0.00,26.60
 2022-01-01,mulakalacheruvu,3.80,25.90
 2022-01-02,mulakalacheruvu,0.00,26.90
 2022-01-03,mulakalacheruvu,0.00,26.00
@@ -17368,6 +17374,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,mulakalacheruvu,0.00,28.00
 2026-12-22,mulakalacheruvu,0.00,28.60
 2026-12-23,mulakalacheruvu,0.00,27.00
+2026-12-24,mulakalacheruvu,0.00,28.00
 2022-01-01,palamaner,4.40,25.00
 2022-01-02,palamaner,0.30,25.90
 2022-01-03,palamaner,0.00,25.60
@@ -19186,6 +19193,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,palamaner,0.00,26.30
 2026-12-22,palamaner,0.00,25.90
 2026-12-23,palamaner,0.20,25.50
+2026-12-24,palamaner,0.10,26.20
 2022-01-01,pattikonda,0.00,29.20
 2022-01-02,pattikonda,0.00,28.90
 2022-01-03,pattikonda,0.00,29.30
@@ -21004,6 +21012,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,pattikonda,0.00,29.40
 2026-12-22,pattikonda,0.00,30.20
 2026-12-23,pattikonda,0.00,29.30
+2026-12-24,pattikonda,0.00,28.20
 2023-01-01,pulivendula,0.00,31.80
 2023-01-02,pulivendula,0.00,31.60
 2023-01-03,pulivendula,0.00,30.60
@@ -24248,6 +24257,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,punganur,0.00,27.10
 2026-12-22,punganur,0.00,27.10
 2026-12-23,punganur,0.00,25.90
+2026-12-24,punganur,0.00,25.90
 2022-01-01,ravulapalem,0.00,29.00
 2022-01-02,ravulapalem,0.10,28.70
 2022-01-03,ravulapalem,0.00,29.60
@@ -26066,6 +26076,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,ravulapalem,0.00,29.80
 2026-12-22,ravulapalem,0.00,29.80
 2026-12-23,ravulapalem,0.00,29.60
+2026-12-24,ravulapalem,0.00,29.20
 2022-01-01,rlykoduru,5.00,25.60
 2022-01-02,rlykoduru,0.40,27.40
 2022-01-03,rlykoduru,3.30,26.30
@@ -27884,6 +27895,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,rlykoduru,0.30,30.10
 2026-12-22,rlykoduru,0.00,28.30
 2026-12-23,rlykoduru,0.30,29.00
+2026-12-24,rlykoduru,0.60,28.40
 2022-01-01,siddavatam,1.80,27.80
 2022-01-02,siddavatam,0.40,28.30
 2022-01-03,siddavatam,0.30,28.30
@@ -29702,6 +29714,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,siddavatam,0.10,31.00
 2026-12-22,siddavatam,0.00,29.90
 2026-12-23,siddavatam,0.00,29.50
+2026-12-24,siddavatam,0.20,30.20
 2022-01-01,tiruchanur,4.50,26.10
 2022-01-02,tiruchanur,0.10,27.80
 2022-01-03,tiruchanur,0.60,26.80
@@ -31520,6 +31533,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,tiruchanur,0.50,29.70
 2026-12-22,tiruchanur,0.00,28.60
 2026-12-23,tiruchanur,0.40,28.50
+2026-12-24,tiruchanur,0.00,29.50
 2023-01-01,tirupati,0.00,28.70
 2023-01-02,tirupati,0.00,28.60
 2023-01-03,tirupati,0.80,26.90
@@ -34764,6 +34778,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,valmikipuram,0.00,27.70
 2026-12-22,valmikipuram,0.00,27.80
 2026-12-23,valmikipuram,0.00,26.60
+2026-12-24,valmikipuram,0.10,27.20
 2023-01-01,vijayawada,0.00,32.00
 2023-01-02,vijayawada,0.30,30.70
 2023-01-03,vijayawada,0.00,30.80
@@ -38008,6 +38023,7 @@ date,market,rain_mm,tmax_c
 2026-12-21,vkota,0.00,26.00
 2026-12-22,vkota,0.00,26.00
 2026-12-23,vkota,0.10,25.30
+2026-12-24,vkota,0.10,25.60
 2022-01-01,yerraguntla,1.70,28.80
 2022-01-02,yerraguntla,0.10,30.10
 2022-01-03,yerraguntla,0.20,28.70
@@ -39826,3 +39842,4 @@ date,market,rain_mm,tmax_c
 2026-12-21,yerraguntla,0.10,31.10
 2026-12-22,yerraguntla,0.00,30.80
 2026-12-23,yerraguntla,0.00,30.20
+2026-12-24,yerraguntla,0.00,30.70
